@@ -1038,25 +1038,6 @@ Mitch Gerhardt
 <strong>5</strong> · Wrap-Up &amp; Feedback
 </div>
 </div>
-<aside class="notes">
-<ul>
-<li>Start with what AI-infused QR is, three examples, and the challenge: what makes it “good”?</li>
-<li>Manuscript 1 steps back to a pre-GenAI case of AI-infused QR, transcription, to see what “good” looked like there.</li>
-<li>Manuscript 2 builds a way to describe “good” AI-infused QR (theory work, project-stacks).</li>
-<li>Manuscript 3 puts that into practice: a comparative case study of deductive codebook application.</li>
-<li>Wrap-up: work done vs. remaining, timeline, and where I need your feedback.</li>
-</ul>
-<style type="text/css">
-span.MJX_Assistive_MathML {
-position:absolute!important;
-clip: rect(1px, 1px, 1px, 1px);
-padding: 1px 0 0 0!important;
-border: 0!important;
-height: 1px!important;
-width: 1px!important;
-overflow: hidden!important;
-display:block!important;
-}</style></aside>
 </section>
 <section id="how-this-presentation-was-made" class="slide level2">
 <h2>How This Presentation Was Made</h2>
@@ -1085,28 +1066,6 @@ Built with my presentation maker, open to the whole research group
 </div>
 </div>
 </div></div>
-<aside class="notes">
-<ul>
-<li>Before you see the rest, I want you to know exactly how these slides were made and who authored what.</li>
-<li>Left: my handwritten outline. I wrote the whole structure of this talk on paper before any code or AI was involved.</li>
-<li>Workflow: I talk through each idea at length using Wispr Flow (voice dictation). These are long, extended conversations about what a slide needs to demonstrate.</li>
-<li>Claude agents then write the HTML/GSAP code for the animation I described. I watch it and refine it, round after round, until it shows what I mean.</li>
-<li>Authorship: the flow of the talk, the concepts, and what each animation demonstrates are mine. The AI does none of the conceptual heavy lifting; it writes animation code.</li>
-<li>The animations use GSAP, a JavaScript animation library; Claude writes the GSAP code to my spec.</li>
-<li>The tool is the presentation maker I built for earlier talks; it’s available to the whole research group.</li>
-<li>This is itself a small case of AI-infused work, with me accountable for every decision.</li>
-</ul>
-<style type="text/css">
-span.MJX_Assistive_MathML {
-position:absolute!important;
-clip: rect(1px, 1px, 1px, 1px);
-padding: 1px 0 0 0!important;
-border: 0!important;
-height: 1px!important;
-width: 1px!important;
-overflow: hidden!important;
-display:block!important;
-}</style></aside>
 </section>
 <section id="ai-infused-qualitative-research" class="slide level2" data-background-color="#E5751F">
 <h2>AI-Infused Qualitative Research</h2>
@@ -1131,26 +1090,6 @@ display:block!important;
 <p>“‘AI-infused’ reflects integration with AI as a complementary component…emphasizing a nuanced approach to its integration in research workflows”</p>
 <p>— Kuka et al., 2025, p. 302</p>
 </div>
-<aside class="notes">
-<ul>
-<li>AI-powered: like a car, the engine is what moves it. Pull the engine and there is no working car.</li>
-<li>That framing implies AI systems <em>do</em> qualitative research. They don’t: people do qualitative research <em>with</em> AI systems.</li>
-<li>AI-infused: researching with AI changes how we associate toward theoretical constructs and methods.</li>
-<li>Kuka et al. (2025): “integration with AI as a complementary component… emphasizing a nuanced approach to its integration in research workflows” (p. 302).</li>
-<li>Powered = automation, no movement without it. Infused = AI supports workflows, lets researchers do and understand new things.</li>
-<li>Infusion runs across research phases (later slide).</li>
-</ul>
-<style type="text/css">
-span.MJX_Assistive_MathML {
-position:absolute!important;
-clip: rect(1px, 1px, 1px, 1px);
-padding: 1px 0 0 0!important;
-border: 0!important;
-height: 1px!important;
-width: 1px!important;
-overflow: hidden!important;
-display:block!important;
-}</style></aside>
 </section>
 <section id="what-is-ai" class="slide level2">
 <h2>What is “AI”?</h2>
@@ -1185,143 +1124,30 @@ display:block!important;
 </div>
 </div>
 </div></div>
-<aside class="notes">
-<ul>
-<li>Four terms I’ll use all talk; each has one visual and one color that stays the same throughout.</li>
-<li><strong>AI</strong>: systems that learn patterns from data instead of following hand-written rules. Training = data in, error (loss) goes down.</li>
-<li><strong>GenAI</strong>: AI that <em>generates</em> new content (text, images, audio) resembling what it was trained on.</li>
-<li><strong>LLM</strong>: GenAI trained on huge amounts of text to predict the next token. ChatGPT, Claude, Gemini run on LLMs.</li>
-<li><strong>DM (decision model)</strong>: AI that maps an input to one of a fixed, researcher-defined set of outcomes. A classifier. It does not generate.</li>
-<li>The difference that matters for qualitative research is <em>what goes in</em> and <em>what comes out</em>.</li>
-<li>[click: LLM] LLM input is a <strong>prompt</strong>: natural-language instructions + the codebook + the excerpt, all as one stream of text. Change the wording of the instructions and the output can change.</li>
-<li>LLM output is <strong>open-ended text</strong>: it can name a code, explain, hedge, or invent a code that is not in the codebook.</li>
-<li>[click: DM] DM input is <strong>the data alone</strong>: the excerpt. The codebook is not in the input; it was built in during training.</li>
-<li>DM output is <strong>constrained</strong>: exactly one of the options the researcher defined.</li>
-<li>Same task (deductive coding), two very different systems: this is the comparison in Manuscript 3.</li>
-</ul>
-<style type="text/css">
-span.MJX_Assistive_MathML {
-position:absolute!important;
-clip: rect(1px, 1px, 1px, 1px);
-padding: 1px 0 0 0!important;
-border: 0!important;
-height: 1px!important;
-width: 1px!important;
-overflow: hidden!important;
-display:block!important;
-}</style></aside>
 </section>
 <section id="what-is-ai-the-model-vs.-the-system" class="slide level2">
 <h2>What is “AI”? The Model vs. the System</h2>
 <div class="gk" data-gk="harness" data-layers="System prompt,Context &amp; retrieval,Tools &amp; memory,Interface">
 
 </div>
-<aside class="notes">
-<ul>
-<li>“AI” also hides a second distinction: the <strong>model</strong> vs. the <strong>system</strong> built around it.</li>
-<li>The <strong>model</strong> is the weights: a fixed file of learned numbers. On its own it only turns a stream of tokens into the next token.</li>
-<li>The <strong>system</strong> (the wrapper, the harness) is everything configured around those weights:
-<ul>
-<li>a <strong>system prompt</strong> that sets role and rules before the user types anything;</li>
-<li><strong>context and retrieval</strong>: which documents, prior turns, or codebook text get pulled in;</li>
-<li><strong>tools and memory</strong>: search, code execution, files, what is remembered across sessions;</li>
-<li>the <strong>interface</strong>: chat window, API, or a research pipeline.</li>
-</ul></li>
-<li>Watch the input: it never reaches the weights directly. It passes through every layer on the way in, and the output passes back through them on the way out.</li>
-<li>Example: GPT-class model vs. ChatGPT; Claude model vs. the Claude app. Same weights, different systems, different behavior.</li>
-<li>For QR this matters because researchers never use a model: they use a system. Much of what decides quality, and who is accountable for it, lives in these outer layers, which researchers can configure and must report (context engineering).</li>
-</ul>
-<style type="text/css">
-span.MJX_Assistive_MathML {
-position:absolute!important;
-clip: rect(1px, 1px, 1px, 1px);
-padding: 1px 0 0 0!important;
-border: 0!important;
-height: 1px!important;
-width: 1px!important;
-overflow: hidden!important;
-display:block!important;
-}</style></aside>
 </section>
 <section id="examples-of-ai-infused-qualitative-research" class="slide level2">
 <h2>Examples of AI-Infused Qualitative Research</h2>
 <div class="gk" data-gk="qrexample" data-mode="overview">
 
 </div>
-<aside class="notes">
-<ul>
-<li>Three examples of AI-infused QR I’ll walk through, one per slide:
-<ol type="1">
-<li>Inductive codebook generation: codes come <em>out of</em> the data.</li>
-<li>Deductive codebook application: codes from theory go <em>into</em> the data.</li>
-<li>Synthetic data generation: creating new data, mostly text.</li>
-</ol></li>
-</ul>
-<style type="text/css">
-span.MJX_Assistive_MathML {
-position:absolute!important;
-clip: rect(1px, 1px, 1px, 1px);
-padding: 1px 0 0 0!important;
-border: 0!important;
-height: 1px!important;
-width: 1px!important;
-overflow: hidden!important;
-display:block!important;
-}</style></aside>
 </section>
 <section id="example-1-inductive-codebook-generation" class="slide level2">
 <h2>Example 1: Inductive Codebook Generation</h2>
 <div class="gk" data-gk="qrexample" data-mode="inductive">
 
 </div>
-<aside class="notes">
-<ul>
-<li>Inductive: the codebook comes <em>out of</em> the data rather than going into it.</li>
-<li>Very simply put, five steps:
-<ol type="1">
-<li>Take a lot of documents (transcripts, open responses).</li>
-<li>Summarize the contents of each one.</li>
-<li>Summarize those summaries, condensing them further.</li>
-<li>Cluster the condensed summaries.</li>
-<li>Assign each cluster a higher-level, single-sentence, second-order code or theme.</li>
-</ol></li>
-<li>AI systems can do pieces of this; the researcher still decides what a cluster <em>means</em>.</li>
-</ul>
-<style type="text/css">
-span.MJX_Assistive_MathML {
-position:absolute!important;
-clip: rect(1px, 1px, 1px, 1px);
-padding: 1px 0 0 0!important;
-border: 0!important;
-height: 1px!important;
-width: 1px!important;
-overflow: hidden!important;
-display:block!important;
-}</style></aside>
 </section>
 <section id="example-2-deductive-codebook-application" class="slide level2">
 <h2>Example 2: Deductive Codebook Application</h2>
 <div class="gk" data-gk="qrexample" data-mode="deductive">
 
 </div>
-<aside class="notes">
-<ul>
-<li>Deductive: start from a predefined list of codes and apply them to text segments.</li>
-<li>The codebook can come from theory: situated expectancy-value theory (expectancy, intrinsic, utility, cost), ecological systems theory, or any other way of thinking about the phenomenon.</li>
-<li>Take the codebook through each segment and apply it with different raters: people, and AI systems as raters.</li>
-<li>We can look at agreement between raters, but ultimately we are relying on the preexisting codebook.</li>
-</ul>
-<style type="text/css">
-span.MJX_Assistive_MathML {
-position:absolute!important;
-clip: rect(1px, 1px, 1px, 1px);
-padding: 1px 0 0 0!important;
-border: 0!important;
-height: 1px!important;
-width: 1px!important;
-overflow: hidden!important;
-display:block!important;
-}</style></aside>
 </section>
 <section id="example-3-synthetic-data-generation" class="slide level2">
 <h2>Example 3: Synthetic Data Generation</h2>
@@ -1339,74 +1165,18 @@ display:block!important;
 </div>
 </div>
 </div></div>
-<aside class="notes">
-<ul>
-<li>Synthetic data generation: creating new data. In educational examples, this is mostly text.</li>
-<li>E.g., generating hypothetical instructor responses to supplement the ones actually collected in interviews.</li>
-<li>Key point: it varies with how much preexisting data you have.</li>
-<li>Lots of preexisting data (left): more checks are possible. To what degree does it replicate known data?</li>
-<li>No known examples (right) [click]: it becomes about demonstrating that the output is what I would expect to have gotten had I collected it.</li>
-</ul>
-<style type="text/css">
-span.MJX_Assistive_MathML {
-position:absolute!important;
-clip: rect(1px, 1px, 1px, 1px);
-padding: 1px 0 0 0!important;
-border: 0!important;
-height: 1px!important;
-width: 1px!important;
-overflow: hidden!important;
-display:block!important;
-}</style></aside>
 </section>
 <section id="challenge-what-makes-ai-infused-qualitative-research-good" class="slide level2">
 <h2>Challenge: What Makes AI-Infused Qualitative Research “Good”?</h2>
 <div class="gk" data-gk="qrexample" data-mode="challenge">
 
 </div>
-<aside class="notes">
-<ul>
-<li>Three examples, three very different kinds of quality work.</li>
-<li>What does it mean to do a temperature sweep for an LLM in inductive codebook generation, next to the steps for computing interrater reliability in deductive codebook application?</li>
-<li>These are totally different things: different systems, potentially different numbers of systems (one LLM vs. two people plus an AI rater vs. one generator).</li>
-<li>And synthetic data is checked against known data <em>or</em> against expectations, depending on what exists.</li>
-<li>So how do we bridge them? What would “good” mean across all three?</li>
-</ul>
-<style type="text/css">
-span.MJX_Assistive_MathML {
-position:absolute!important;
-clip: rect(1px, 1px, 1px, 1px);
-padding: 1px 0 0 0!important;
-border: 0!important;
-height: 1px!important;
-width: 1px!important;
-overflow: hidden!important;
-display:block!important;
-}</style></aside>
 </section>
 <section id="challenge-ai-takes-the-research-process-in-unpredictable-directions" class="slide level2">
 <h2>Challenge: AI Takes the Research Process in Unpredictable Directions</h2>
 <div class="gk" data-gk="qrexample" data-mode="loop">
 
 </div>
-<aside class="notes">
-<ul>
-<li>On paper, research runs as a loop: literature review, data collection, data analysis, writing and publication.</li>
-<li>With AI systems involved, phases blend and scale unpredictably.</li>
-<li>E.g., you’re talking with a chatbot while writing a paper; it introduces a new idea that sends you back to the literature review, then into analysis, then somewhere else entirely.</li>
-<li>Quality criteria tied to one phase or one system don’t follow you through that path.</li>
-</ul>
-<style type="text/css">
-span.MJX_Assistive_MathML {
-position:absolute!important;
-clip: rect(1px, 1px, 1px, 1px);
-padding: 1px 0 0 0!important;
-border: 0!important;
-height: 1px!important;
-width: 1px!important;
-overflow: hidden!important;
-display:block!important;
-}</style></aside>
 </section>
 <section id="dissertation-aim" class="slide level2">
 <h2>Dissertation Aim</h2>
@@ -1416,33 +1186,6 @@ display:block!important;
 <div class="fragment qr-reconcile">
 
 </div>
-<aside class="notes">
-<ul>
-<li>So, wrapping up the introduction: this dissertation is centrally aimed at determining what makes AI-infused qualitative research good.</li>
-<li>That question comes with two known challenges:
-<ul>
-<li>Discerning quality <em>between</em> AI-infused buckets: a temperature sweep, interrater reliability, and replication checks don’t obviously compare.</li>
-<li>Negotiating the unpredictability and blending of research phases once AI systems are in the loop.</li>
-</ul></li>
-<li>[click] To answer it, we have to know what good research means in the first place: consult existing notions of research quality, then ask how AI changes them.</li>
-<li>That’s the shape of the three manuscripts:
-<ul>
-<li>Manuscript 1 looks back: transcription, and how AI systems change transcription quality.</li>
-<li>Manuscript 2 generalizes: from transcription to AI-infused qualitative research quality broadly.</li>
-<li>Manuscript 3 applies: putting that notion of quality into practice on a real AI-infused QR task.</li>
-</ul></li>
-</ul>
-<style type="text/css">
-span.MJX_Assistive_MathML {
-position:absolute!important;
-clip: rect(1px, 1px, 1px, 1px);
-padding: 1px 0 0 0!important;
-border: 0!important;
-height: 1px!important;
-width: 1px!important;
-overflow: hidden!important;
-display:block!important;
-}</style></aside>
 </section>
 <section id="manuscript-1-ai-infused-qualitative-transcription" class="slide level2" data-background-color="#E5751F">
 <h2>Manuscript 1: AI-Infused Qualitative Transcription</h2>
@@ -1465,34 +1208,6 @@ display:block!important;
 <p>“One of the consequences of ignoring transcription procedure is that the researchers rarely produce a transcript that does reflect their research goals and the state of the field.”</p>
 <p>— Ochs, 1979, p. 168</p>
 </div>
-<aside class="notes">
-<p><strong>Click 1: Spoken Event</strong></p>
-<ul>
-<li>Start with Ochs (1979), “Transcription as Theory”: transcribing young children’s talk with adults was extremely hard. Her transcripts did not just record the interaction; they shaped what readers saw in it.</li>
-<li>Her point spawned decades of work across ethnomethodology, linguistics, conversation and discourse analysis, and literary theory: how we make sense of spoken and written communication, and the choices (some explicit, some not) we make when we interpret one another.</li>
-</ul>
-<p><strong>Click 2: Transcriber’s Choices</strong> (Ochs quote appears)</p>
-<ul>
-<li>Transcribers go from a spoken event between people to a transcript that encodes some aspects of the interaction, never all of them. Gesture, gaze: I’m gesturing right now, and none of it would make the page.</li>
-<li>So qualitative transcription hinges on researcher selectivity, and that selectivity imposes values: ideas about what counts as valid speech. Transcribers have to interrogate those choices.</li>
-</ul>
-<p><strong>Click 3: Transcript</strong> (ends by reflowing into speaker columns)</p>
-<ul>
-<li>Layout is one of those choices. English readers expect left-to-right, top-to-bottom, so a vertical script makes each turn read as a response to the one above it, and whoever sits in the left column reads as the initiator.</li>
-<li>We also expect clearly defined speakers. That breaks down in group interaction: overlap, side talk, who is addressing whom.</li>
-<li>Further reading for this thread: Mishler (1991); Lapadat &amp; Lindsay (1999); Bucholtz (2000); Oliver, Serovich &amp; Mason (2005); Davidson (2009).</li>
-</ul>
-<style type="text/css">
-span.MJX_Assistive_MathML {
-position:absolute!important;
-clip: rect(1px, 1px, 1px, 1px);
-padding: 1px 0 0 0!important;
-border: 0!important;
-height: 1px!important;
-width: 1px!important;
-overflow: hidden!important;
-display:block!important;
-}</style></aside>
 </section>
 <section id="pre-ai-transcription-quality" class="slide level2">
 <h2>Pre-AI Transcription Quality</h2>
@@ -1508,32 +1223,6 @@ display:block!important;
 <div class="cite-line">
 <p>1979 → early 2000s</p>
 </div>
-<aside class="notes">
-<ul>
-<li>Before AI, these conversations were at the forefront of transcription. Across the literature from Ochs (1979) into the early 2000s, transcription quality hinged on researchers interrogating their selective choices.</li>
-<li>Quality = the decision-making process: how well choices were reflected on, how well they were described for fellow researchers, and how far the transcript could be trusted as what is “known” about a phenomenon for downstream analysis.</li>
-</ul>
-<p><strong>Click: Maton’s (2003) three reflexive relations</strong></p>
-<ul>
-<li>What does “reflected on” mean? Maton (2003) gives three relations, all required whenever we make a knowledge claim.</li>
-<li>Objectifying relation: knower to object. The transcriber relative to the recorded event.</li>
-<li>Social relation: knower to knowledge. The transcriber relative to the transcript, the claim that results from transcribing.</li>
-<li>Epistemic relation: knowledge to object. The transcript relative to the event, what is known.</li>
-<li>The transcript is held in suspension between these relations. Pre-AI quality hinged on describing all three.</li>
-<li>That is what we mean by reflexivity. Positionality is an emphasis on one leg, the social relation.</li>
-<li>Hold onto this: quality was located in the transcriber’s reflexive decisions. Next slide: what happens when an ASR system makes those decisions.</li>
-</ul>
-<style type="text/css">
-span.MJX_Assistive_MathML {
-position:absolute!important;
-clip: rect(1px, 1px, 1px, 1px);
-padding: 1px 0 0 0!important;
-border: 0!important;
-height: 1px!important;
-width: 1px!important;
-overflow: hidden!important;
-display:block!important;
-}</style></aside>
 </section>
 <section id="ai-based-automatic-speech-recognition-asr" class="slide level2">
 <h2>AI-Based Automatic Speech Recognition (ASR)</h2>
@@ -1553,41 +1242,6 @@ display:block!important;
 <p>“These performance gaps revealed a new category of dialect discrimination, finding speech models disproportionately confused by the phonetics, phonology, and prosody of AAVE.”</p>
 <p>— Mengesha et al., 2021, p. 2</p>
 </div>
-<aside class="notes">
-<p><strong>Click 1: Text–audio pairs</strong></p>
-<ul>
-<li>ASR systems come in various technical forms (Cui et al., 2025; Arora et al., 2025; Ma et al., 2025), but like other AI systems they are trained on text–speech pairs: an audio clip and the text that “should” come out of it (Chen et al., 2026).</li>
-<li>Where do those pairs come from? Largely contrived datasets assembled by engineers: scripted responses, call-center style utterances, read speech, checked by human verifiers, then added to a corpus.</li>
-<li>That is not what a research interview sounds like. Being a system that does the transcription qualitative researchers care about is a different target from these datasets, and from computer science notions of transcription quality. We’ll get into that.</li>
-<li>Note who draws the frame: ASR developers curate the data, so they are deciding what counts as speech. Hold that thought, we come back to it.</li>
-<li>Performance took off with the rise of “big data” in the 2000s internet era (Nassif et al., 2019). Performance depends on that data.</li>
-</ul>
-<p><strong>Click 2: Training</strong></p>
-<ul>
-<li>Same AI picture as earlier: data in, loss goes down. The model gets very good at finding the text that best matches a given audio sample, <em>as defined by its training pairs</em>.</li>
-<li>As ASR became prevalent in the 2000s and 2010s, researchers tired of transcription labor jumped at it (Bokhove &amp; Downey, 2018; McMullin, 2023).</li>
-</ul>
-<p><strong>Click 3: Bias</strong> (Mengesha quote appears)</p>
-<ul>
-<li>Like any AI system, ASR is biased toward audio phenomena and textual representations that are well represented in its training data (e.g., Feng et al., 2024; Tran et al., 2023; Mengesha et al., 2021).</li>
-<li>Word error rate (WER): the share of words an ASR system gets wrong (substituted, dropped, or inserted) against a reference transcript.</li>
-<li>Koenecke et al. (2020), Table 2: identical short phrases spoken by Black and white speakers. Every one of five commercial systems did worse on Black speakers: Apple 0.28 vs. 0.12, IBM 0.21 vs. 0.10, Google 0.17 vs. 0.11, Amazon 0.18 vs. 0.08, Microsoft 0.13 vs. 0.07. Averaged, 0.19 vs. 0.10, roughly double.</li>
-<li>The top rows show what that means in a transcript: about 2 in 10 words wrong vs. 1 in 10, for the same phrases.</li>
-<li>Mengesha et al. (2021) interviewed AAVE speakers about home assistants: they changed their accents and avoided likely-to-fail requests. The authors call it “a new category of dialect discrimination,” from “speech models [that] are disproportionately confused by the phonetics, phonology, and prosody of AAVE” (p. 2).</li>
-<li>Another example: Tran et al. (2023) show SOTA commercial ASR misses nearly all clinically relevant non-lexical tokens (“mmhmm,” “uh-uh”).</li>
-<li>These biases stay hidden from users, researchers included; a transcript of an AAVE speaker does not arrive with a warning label saying “Only 80% confident!” (Crawford, 2021).</li>
-</ul>
-<style type="text/css">
-span.MJX_Assistive_MathML {
-position:absolute!important;
-clip: rect(1px, 1px, 1px, 1px);
-padding: 1px 0 0 0!important;
-border: 0!important;
-height: 1px!important;
-width: 1px!important;
-overflow: hidden!important;
-display:block!important;
-}</style></aside>
 </section>
 <section id="asr-based-transcription-quality" class="slide level2">
 <h2>ASR-Based Transcription Quality</h2>
@@ -1610,46 +1264,6 @@ display:block!important;
 <p>“A feasible solution for research purposes… that can then be perfected with far less manual labour than before.”</p>
 <p>— Bokhove &amp; Downey, 2018, p. 11</p>
 </div>
-<aside class="notes">
-<p><strong>Entry: timeline</strong></p>
-<ul>
-<li>Pre-AI, quality was located in the transcriber’s reflexive decisions. What did transcription researchers do once ASR grew popular in the late 2000s and 2010s?</li>
-<li>Davidson (2009): ASR extends the historical link between technology and transcription. Transcription has always relied on tools like tape recorders.</li>
-<li>Johnson (2011): significant time savings and low cost.</li>
-</ul>
-<p><strong>Click 1: Transcription quality</strong> (Maton’s triangle, carried over from two slides back)</p>
-<ul>
-<li>Hold onto the triangle: transcriber, event, transcript. That is where quality lived.</li>
-</ul>
-<p><strong>Click 2: Bokhove &amp; Downey (2018)</strong> (quote appears)</p>
-<ul>
-<li>Through that growth, Bokhove &amp; Downey (2018) argue ASR produces “good enough transcripts.” Hundreds of citations.</li>
-<li>They test ASR across three cases: an 8th-grade classroom, a court case, and a government testimony, with YouTube doing the transcribing.</li>
-<li>In 2018, mind you, they call it “a feasible solution for research purposes… that can then be perfected with far less manual labour than before” (p. 11).</li>
-</ul>
-<p><strong>Click 3: Da Silva (2021), Russell et al. (2024)</strong></p>
-<ul>
-<li>Da Silva (2021) builds a more robust version: download the files securely, then transcribe on a local computer so the data never goes to third parties.</li>
-<li>Russell et al. (2024): manual correction is sufficient for ASR transcripts. But they do not say what that correction entails.</li>
-<li>Quality is now about the pipeline: which system, where it runs, and a check at the end.</li>
-</ul>
-<p><strong>Click 4: The shift</strong></p>
-<ul>
-<li>Quality moves away from Maton’s triangle (transcriber, event, transcript) toward managing the technological processes by which transcripts get made, producing “good enough” transcripts.</li>
-<li>Goodhart’s law: when a standard becomes a measure of quality, it ceases to be a good measure. Little stops people from presenting work as “verbatim”, though transcription researchers have chastised the idea of verbatim transcripts outright because it breaks down those relationships of quality.</li>
-<li>Key point: AI-based ASR popularized the “good enough” transcript, good enough for a manual check. But the manual check is ill-specified, the process that creates transcripts is ill-specified, and both depend on the researcher’s technical expertise.</li>
-</ul>
-<style type="text/css">
-span.MJX_Assistive_MathML {
-position:absolute!important;
-clip: rect(1px, 1px, 1px, 1px);
-padding: 1px 0 0 0!important;
-border: 0!important;
-height: 1px!important;
-width: 1px!important;
-overflow: hidden!important;
-display:block!important;
-}</style></aside>
 </section>
 <section id="transcription-goes-unmentioned" class="slide level2">
 <h2>Transcription Goes Unmentioned</h2>
@@ -1712,43 +1326,6 @@ Weller &amp; McKenna (2001), nursing
 <p>“There is an absence of empirical studies that address how transcription is understood by researchers from within qualitative research…”</p>
 <p>— Davidson, 2009, p. 7</p>
 </div>
-<aside class="notes">
-<p><strong>Entry: Poland’s list</strong> (pre-AI: quality = thorough description)</p>
-<ul>
-<li>How does AI-based ASR change transcription quality in practice? Start with what quality looked like.</li>
-<li>Poland (2003): a quality transcript involves strategies for maximizing audio quality, notation systems, working with transcribers, reviewing transcription quality, member checks, flagging ambiguity, using field notes and other sources to corroborate interpolation of difficult passages, and reporting on transcription quality in published findings (pp. 6, 37).</li>
-</ul>
-<p><strong>Click 1: McMullin (2023)</strong></p>
-<ul>
-<li>133 articles in third-sector research, a field that uses transcription much like engineering education.</li>
-<li>41% did not mention transcription at all. Only 11% mentioned transcripts, and the most common description was “recorded and transcribed,” with no more detail.</li>
-</ul>
-<p><strong>Click 2: Weller &amp; McKenna (2001)</strong></p>
-<ul>
-<li>In nursing, 66% of papers described interviews as “transcribed” without any detail.</li>
-<li>Davidson (2009) wrote about this at length: transcription relegated from a recognized qualitative method to a sidelined, benched one that studies largely disregard.</li>
-</ul>
-<p><strong>Click 3: Tracy (2010)</strong> (quote appears)</p>
-<ul>
-<li>Tracy names it explicitly: “In terms of interviewing, demonstrations of rigor include the number and length of interviews, the appropriateness and breadth of the interview sample given the goals of the study, the types of questions asked, the level of transcription detail, the practices taken to ensure transcript accuracy, and the resultant number of pages of interview transcripts. Rigorous data analysis may be achieved through providing the reader with an explanation about the process by which the raw data are transformed and organized into the research report.” (p. 841)</li>
-<li>So: a complete transformation, from a world of thorough description to one where AI systems are “good enough” and we hardly need to talk about them at all.</li>
-</ul>
-<p><strong>Click 4: Davidson (2009)</strong> (Tracy quote swaps for Davidson)</p>
-<ul>
-<li>Davidson: “there is an absence of empirical studies that address how transcription is understood by researchers from within qualitative research, how qualitative researchers relate transcription to their theoretical approaches in specific research projects, or how failure to relate transcription to theoretical assumptions impacts on the achievement of research goals in qualitative research.” (p. 7)</li>
-<li>No one has done this survey in engineering education yet. It would be straightforward; the hard part is assembling the corpus of papers. A possible add-on study.</li>
-</ul>
-<style type="text/css">
-span.MJX_Assistive_MathML {
-position:absolute!important;
-clip: rect(1px, 1px, 1px, 1px);
-padding: 1px 0 0 0!important;
-border: 0!important;
-height: 1px!important;
-width: 1px!important;
-overflow: hidden!important;
-display:block!important;
-}</style></aside>
 </section>
 <section id="manuscript-1-what-makes-transcription-good" class="slide level2">
 <h2>Manuscript 1: What Makes Transcription “Good”?</h2>
@@ -1761,34 +1338,6 @@ display:block!important;
 <div class="fragment qs-step" data-fragment-index="2">
 
 </div>
-<aside class="notes">
-<p><strong>Entry: Transcription quality</strong> (three pre-AI qualities)</p>
-<ul>
-<li>So that’s the phenomenon. AI changed what transcription quality looks like. But what do we do with that? How do we study it?</li>
-<li>Manuscript 1 studies this phenomenon: what does it mean for transcription to be good, and how does that change when AI systems come in?</li>
-<li>Before AI, quality meant choices reflected on, the process described, the transcriber positioned relative to the event (Ochs, 1979; Poland, 2003; Maton, 2003).</li>
-</ul>
-<p><strong>Click 1: AI arrives</strong> (qualities fade, “Forgotten”)</p>
-<ul>
-<li>When AI systems come in, people mostly don’t care. They look at the transcript and say: it’s good enough, and it saves us a lot of time.</li>
-<li>Then we all forget about transcription. That’s the 41% and 66% from a moment ago (McMullin, 2023; Weller &amp; McKenna, 2001).</li>
-</ul>
-<p><strong>Click 2: The question</strong></p>
-<ul>
-<li>So Manuscript 1 asks: what is “good” now? What makes AI-infused transcription good?</li>
-<li>How I study it: a critical review, next slide.</li>
-</ul>
-<style type="text/css">
-span.MJX_Assistive_MathML {
-position:absolute!important;
-clip: rect(1px, 1px, 1px, 1px);
-padding: 1px 0 0 0!important;
-border: 0!important;
-height: 1px!important;
-width: 1px!important;
-overflow: hidden!important;
-display:block!important;
-}</style></aside>
 </section>
 <section id="critical-reviews" class="slide level2">
 <h2>Critical Reviews</h2>
@@ -1813,37 +1362,6 @@ display:block!important;
 <p>“Beyond mere description of identified articles”</p>
 <p>— Grant &amp; Booth, 2009, p. 93</p>
 </div>
-<aside class="notes">
-<ul>
-<li>Manuscript 1 is a critical review: the past 50 years of transcription literature, with attention to the rise and then dominance of AI-based ASR.</li>
-<li>Sutton et al. (2019) map the “review family”: critical reviews sit among many review types, each with its own retrieval and synthesis demands.</li>
-<li>Grant &amp; Booth (2009) sharpen it: a critical review goes “beyond mere description of identified articles” and includes a degree of analysis and conceptual innovation. An effective one “presents, analyses and synthesizes material from diverse sources” and typically manifests in a hypothesis or model (p. 93).</li>
-<li>Done (Literature): what we just walked through, the literature on AI-based ASR and on transcription quality, pre-AI and ASR-era.</li>
-</ul>
-<p><strong>Click 1: Case studies</strong></p>
-<ul>
-<li>A literature synthesis on its own is not enough; it needs other, diverse sources of evidence alongside it.</li>
-<li>So the next two slides are two case studies of how transcription quality changes with AI systems: AI systems that “notate” and AI systems that “interpret.”</li>
-</ul>
-<p><strong>Click 2: Model</strong></p>
-<ul>
-<li>From the literature plus the case studies, I build a conceptual model of AI-infused transcription quality. That is the “conceptual innovation” Grant &amp; Booth ask of a critical review; I’ll come to it after the cases.</li>
-</ul>
-<p><strong>Click 3: Back to the big question</strong></p>
-<ul>
-<li>The model ties back to the theme of this whole talk: what makes AI-infused qualitative research “good”?</li>
-</ul>
-<style type="text/css">
-span.MJX_Assistive_MathML {
-position:absolute!important;
-clip: rect(1px, 1px, 1px, 1px);
-padding: 1px 0 0 0!important;
-border: 0!important;
-height: 1px!important;
-width: 1px!important;
-overflow: hidden!important;
-display:block!important;
-}</style></aside>
 </section>
 <section id="case-study-1-ai-systems-notate" class="slide level2">
 <h2>Case Study 1: AI Systems “Notate”</h2>
@@ -1859,49 +1377,6 @@ display:block!important;
 <div class="fragment nt-step" data-fragment-index="3">
 
 </div>
-<aside class="notes">
-<ul>
-<li>Case study 1 asks: what happens when we ask AI systems to transcribe the way transcribers actually do, with a notation system?</li>
-<li>Start from current practice: researchers open Zoom or Teams, interview the participant, and download the transcript Zoom produces. An ASR system runs on the backend, and the transcript is taken as-is.</li>
-</ul>
-<p><strong>Click 1: The pipeline</strong></p>
-<ul>
-<li>We do something similar, but make the system transcribe using a notation system.</li>
-<li>ASR systems are not designed to receive a prompt, so each one is paired with an MLLM that applies the notation on top of what the ASR system produces.</li>
-<li>A few audio samples go through five ASR models:
-<ul>
-<li>Parakeet-TDT-0.6B-v3, NVIDIA (Sekoyan et al., 2025)</li>
-<li>SeamlessM4T v2 Large, Meta (Seamless Communication et al., 2023)</li>
-<li>Granite 4.0 1B Speech, IBM (Saon et al., 2025)</li>
-<li>Whisper large-v3, OpenAI (Radford et al., 2023)</li>
-<li>Qwen3-ASR-1.7B, Alibaba, built on Qwen3-Omni (Shi et al., 2026)</li>
-</ul></li>
-<li>Three notation systems: Jefferson (Hepburn &amp; Bolden, 2012), Braun &amp; Clarke (2013), Guendouzi &amp; Müller (2005). Each is formatted the same way, and one consistent prompt tells the MLLM: “Here is a transcript from an ASR model; here is the notation system; apply it.”</li>
-<li>MLLMs: Nemotron, Gemma 4 E2B, Gemma 4 E4B, Qwen3-Omni.</li>
-<li>Everything is hosted by the university or self-hosted on my computer, so no data goes to third parties.</li>
-</ul>
-<p><strong>Click 2: Combinations</strong></p>
-<ul>
-<li>Every ASR × notation × MLLM combination yields a notated transcript, for every audio sample. That’s a lot of transcripts of the same audio.</li>
-</ul>
-<p><strong>Click 3: Comparison</strong></p>
-<ul>
-<li>I transcribe the same audio myself in each notation style; that is the reference.</li>
-<li>Word error rate has to be modified: hits, substitutions, deletions, and insertions are counted over tokens, where a token is a word, a punctuation mark (itself a kind of notation), or a notation symbol.</li>
-<li>I’ll also report match error rate (MER) and word information lost (WIL), but the point isn’t the metrics.</li>
-<li>The point: the transcripts will vary. ASR and AI systems are making choices about how to transcribe. It takes all this work for us to inspect those choices, while researchers just assume them, take them for granted, and pretend nothing is wrong.</li>
-</ul>
-<style type="text/css">
-span.MJX_Assistive_MathML {
-position:absolute!important;
-clip: rect(1px, 1px, 1px, 1px);
-padding: 1px 0 0 0!important;
-border: 0!important;
-height: 1px!important;
-width: 1px!important;
-overflow: hidden!important;
-display:block!important;
-}</style></aside>
 </section>
 <section id="case-study-2-ai-systems-interpret" class="slide level2">
 <h2>Case Study 2: AI Systems “Interpret”</h2>
@@ -1917,45 +1392,6 @@ display:block!important;
 <div class="fragment ip-step" data-fragment-index="3">
 
 </div>
-<aside class="notes">
-<p><strong>Entry: the risk</strong></p>
-<ul>
-<li>Case study 2: transcripts are interpreted differently depending on how they are formatted, what they contain, and the choices researchers make when constructing them.</li>
-<li>That sounds obvious. It becomes consequential once we rely on other AI systems to analyze transcripts.</li>
-<li>If we are not intentional about what goes into the transcript, the AI systems analyzing it can be thrown off: they drift from our intended analysis because the transcript is not the quality the downstream AI-based analysis needs.</li>
-</ul>
-<p><strong>Click 1: The study</strong></p>
-<ul>
-<li>So: how do LLMs interpret transcripts? A few different LLMs, each given a few versions of the same transcript.</li>
-<li>A raw transcript: in effect a very denaturalized transcript, nothing about the event except the words.</li>
-<li>Notated transcripts: the ones from case study 1 (Jefferson, Braun &amp; Clarke, Guendouzi &amp; Müller).</li>
-<li>One transcript at a time, with a very structured prompt: answer questions using only this transcript.</li>
-</ul>
-<p><strong>Click 2: Questions by difficulty</strong></p>
-<ul>
-<li>We vary the questions: easy, medium, hard, and impossible, defined by what the transcript contains.</li>
-<li>Easy: answerable from the words; no notation symbols needed.</li>
-<li>Hard: answerable only by reading the notation system.</li>
-<li>Impossible: relies on context that is not in the transcript at all, in the words or the notation. The right answer is “the transcript doesn’t say.”</li>
-</ul>
-<p><strong>Click 3: Hypothesis</strong></p>
-<ul>
-<li>Then we ask: does accuracy vary not just with question difficulty and what the question asks, but with the transcript the model receives?</li>
-<li>Hypothesis 1: LLMs differ from one another in how they interpret the same transcript.</li>
-<li>Hypothesis 2: different notated transcripts produce different responses. An LLM is likely better at interpretive questions when its transcript uses a notation system built to capture interpretive uncertainty, feeling, and the sense-making in interaction, versus words alone.</li>
-<li>The grid shading is the hypothesis, not results.</li>
-</ul>
-<style type="text/css">
-span.MJX_Assistive_MathML {
-position:absolute!important;
-clip: rect(1px, 1px, 1px, 1px);
-padding: 1px 0 0 0!important;
-border: 0!important;
-height: 1px!important;
-width: 1px!important;
-overflow: hidden!important;
-display:block!important;
-}</style></aside>
 </section>
 <section id="conceptual-model-of-ai-infused-qualitative-transcription" class="slide level2">
 <h2>Conceptual Model of AI-Infused Qualitative Transcription</h2>
@@ -1971,38 +1407,6 @@ display:block!important;
 <div class="fragment ph-step" data-fragment-index="3">
 
 </div>
-<aside class="notes">
-<p><strong>Entry: Production</strong> (Maton’s triangle returns, edges moving)</p>
-<ul>
-<li>To finish Manuscript 1: the conceptual model. It brings back Maton’s (2003) reflexive relations from the pre-AI quality slide, and argues they are really multiple phases of AI-based transcription that researchers should be describing.</li>
-<li>Phase 1 is production: the transcript is produced. As in pre-AI transcription quality, the transcript is the knowledge claim. The process is creating the transcript, and the relationships involved in producing it (transcriber to voice event, transcriber to transcript, transcript to voice event) are still open and being worked out. That is why the edges are moving.</li>
-</ul>
-<p><strong>Click 1: Fixing</strong> (dashes close, transcript locks)</p>
-<ul>
-<li>At some point the transcript is fixed: it is judged satisfactory relative to the research context and research goals.</li>
-<li>At that point the relationships that were once dynamic are solidified, concretized, we might even say reified. The transcript is now treated as a description of what actually occurred.</li>
-</ul>
-<p><strong>Click 2: Downstream</strong> (transcript slides into the Known corner)</p>
-<ul>
-<li>What actually occurred is now embedded in the transcript, and we use it as what is known. It substitutes for the voice event in a new triangle: the transcript as the known, the researchers as knowers, and the resulting research claims as knowledge.</li>
-<li>The things we then say follow from what the transcript contains. The transcript is treated as the known event.</li>
-<li>So, three phases: production, fixing, downstream. The transcript is produced, reified, and used.</li>
-</ul>
-<p><strong>Click 3: Described</strong> (transitions turn orange, bracket)</p>
-<ul>
-<li>The key move: researchers do not just pass through these phases. The model asks them to describe, in their publications, the relationships within each phase <em>and</em> the transitions between them: how the transcript was produced, when and why it was fixed, and what it is then used to claim.</li>
-</ul>
-<style type="text/css">
-span.MJX_Assistive_MathML {
-position:absolute!important;
-clip: rect(1px, 1px, 1px, 1px);
-padding: 1px 0 0 0!important;
-border: 0!important;
-height: 1px!important;
-width: 1px!important;
-overflow: hidden!important;
-display:block!important;
-}</style></aside>
 </section>
 <section id="what-makes-ai-infused-qualitative-transcription-good" class="slide level2">
 <h2>What Makes AI-Infused Qualitative Transcription “Good”?</h2>
@@ -2021,46 +1425,6 @@ display:block!important;
 <div class="card card--filled card--maroon fragment" data-fragment-index="4" style="width: 64%; margin: 0.4em auto 0; text-align: center;">
 <p>Good AI-infused QR: track how quality transforms</p>
 </div>
-<aside class="notes">
-<p><strong>Entry: Back where we started</strong> (slide 20’s end state: “good enough”, forgotten, “?”)</p>
-<ul>
-<li>Back to the question from the start of Manuscript 1: what makes interview transcription good, now that AI systems are in the loop?</li>
-</ul>
-<p><strong>Click 1: Still present</strong> (qualities return, “good enough” struck, Production · Fixing · Downstream)</p>
-<ul>
-<li>What we learn: when AI systems come in, we can’t forget about quality. It is still very much present.</li>
-<li>The conceptual model shows where: production, fixing, downstream. Good transcription explains all of that.</li>
-<li>Transcribing means constructing data. So I need to describe how I constructed it in my publications, and think about it while I’m doing the research.</li>
-</ul>
-<p><strong>Click 2: Transformed</strong> (each quality takes its AI form)</p>
-<ul>
-<li>Quality also transforms. The qualities it used to have take slightly different forms.</li>
-<li>It’s not just “did I describe how I transcribed?” It’s also “did I describe the ASR system?”</li>
-<li>Not just “where do I stand relative to the event?” Also “how do I know I’m accounting for the bias of these models?” (Koenecke et al., 2020; Mengesha et al., 2021).</li>
-<li>Not just my choices: the model’s choices, which case study 1 makes visible.</li>
-</ul>
-<p><strong>Click 3: Added with AI</strong></p>
-<ul>
-<li>And quality takes on new elements: technical ones, normative practices, sense-making, world-making (with social and research ramifications running through all of them).</li>
-<li>AI changes how we solve ill-defined problems in research.</li>
-</ul>
-<p><strong>Click 4: Back to the big question</strong></p>
-<ul>
-<li>So what makes AI-infused qualitative research “good”? Looking back at what we’ve learned: we have to be intentional.</li>
-<li>Pay close attention to how quality changes when AI systems come in. Don’t assume we can throw a preexisting quality model onto it.</li>
-<li>That sets up Manuscript 2.</li>
-</ul>
-<style type="text/css">
-span.MJX_Assistive_MathML {
-position:absolute!important;
-clip: rect(1px, 1px, 1px, 1px);
-padding: 1px 0 0 0!important;
-border: 0!important;
-height: 1px!important;
-width: 1px!important;
-overflow: hidden!important;
-display:block!important;
-}</style></aside>
 </section>
 <section id="manuscript-2-ai-infused-qualitative-research-quality" class="slide level2" data-background-color="#E5751F">
 <h2>Manuscript 2: AI-Infused Qualitative Research Quality</h2>
@@ -2090,53 +1454,6 @@ display:block!important;
 <p>“meanings [are] social products… formed in and through the defining activities of people as they interact”</p>
 <p>— Blumer, 1969, p. 5; Charmaz et al., 2019</p>
 </div>
-<aside class="notes">
-<p><strong>Entry: Bigger than transcription</strong> (Transcription: transformed + added → AI-infused QR: transformed? added?)</p>
-<ul>
-<li>Manuscript 1 showed what happens to one phase, transcription, when AI systems come in.</li>
-<li>Quality didn’t disappear. Old notions of quality transformed, and new concerns were added.</li>
-<li>Now I think bigger: AI-infused qualitative research in general. Expect the same two moves: change what we already do, and account for what is newly possible with AI systems.</li>
-</ul>
-<p><strong>Click 1: The critique</strong> (416 researchers; three objections)</p>
-<ul>
-<li>A prominent critique: Jowsey et al. (2025), an open letter signed by 416 qualitative researchers from 38 countries.</li>
-<li>They “reject the use of generative artificial intelligence (GenAI) applications for Big Q Qualitative approaches” (p. 1).</li>
-<li>Three reasons (p. 1):
-<ol type="1">
-<li>“GenAI as simulated intelligence is incapable of meaning making”</li>
-<li>“Qualitative research should remain a distinctly human practice”</li>
-<li>“The established manifold harms of GenAI, especially to the environment and workers in the Global South”</li>
-</ol></li>
-<li>I want to answer each.</li>
-</ul>
-<p><strong>Click 2: Objections 1 and 3 contradict each other</strong></p>
-<ul>
-<li>The concern isn’t that AI systems can’t make meaning. It’s that human meaning-making systems transform when AI systems come in, as we saw with transcription.</li>
-<li>And objection 3 undercuts objection 1: GenAI can only have manifold harms if it makes meaning, or if people make meaning with it. It can’t make no meaning and also make harmful meaning.</li>
-</ul>
-<p><strong>Click 3: Still a human practice</strong></p>
-<ul>
-<li>It still is a distinctly human practice. ASR systems don’t produce themselves or transcribe on their own; a person sets them up and runs them.</li>
-<li>Remember case study 1: all the work just to get these models to behave the way we want.</li>
-<li>Saying AI-infused QR isn’t a human practice goes against the current state of the field.</li>
-</ul>
-<p><strong>Click 4: Meaning is made in interaction</strong></p>
-<ul>
-<li>I’m working from an interactionist framing (Blumer, 1969; Charmaz et al., 2019): meanings are “formed in and through the defining activities of people as they interact” (Blumer, 1969, p. 5).</li>
-<li>So AI systems aren’t making meaning on their own, and humans aren’t abdicating meaning-making. People make meaning with these systems.</li>
-<li>The real problem: those meaning-making systems become very different when AI systems are introduced. That’s what research quality has to account for.</li>
-</ul>
-<style type="text/css">
-span.MJX_Assistive_MathML {
-position:absolute!important;
-clip: rect(1px, 1px, 1px, 1px);
-padding: 1px 0 0 0!important;
-border: 0!important;
-height: 1px!important;
-width: 1px!important;
-overflow: hidden!important;
-display:block!important;
-}</style></aside>
 </section>
 <section id="judging-the-cheese-or-the-cheesemaking" class="slide level2">
 <h2>Judging the Cheese or the Cheesemaking?</h2>
@@ -2156,42 +1473,6 @@ display:block!important;
 <p>By differentiating the “‘preparation process’ and ‘final texture,’ cheesemakers have created a universal and simple criterion that allows cheesemakers in different traditions to earn from, admire, and dialogue with each other.”</p>
 <p>— Tracy, 2010, p. 839</p>
 </div>
-<aside class="notes">
-<p><strong>Entry: Tracy’s analogy</strong> (Cheesemaking: pressed, settled, mixed → Cheese: melts, crumbles, squeaks)</p>
-<ul>
-<li>Tracy (2010) and her eight Big-Tent criteria. She separates means from ends with cheesemaking.</li>
-<li>The means: how a cheese is made. Pressed like cheddar, settled like feta, mixed like paneer.</li>
-<li>The ends: the cheese itself. Brie melts, blue cheese crumbles, curds squeak.</li>
-</ul>
-<p><strong>Click 1: Judged apart</strong> (checks on both sides; Mouthfeel → Big-Tent criteria)</p>
-<ul>
-<li>We can judge how a cheese was produced and judge the cheese, separately, even though they’re connected.</li>
-<li>Mouthfeel is a universal marker of good cheese that doesn’t depend on the process. Treating process or texture as the criterion “conflates means and ends” (p. 839).</li>
-<li>That separation is what lets her name universal criteria for qualitative quality: the Big Tent.</li>
-</ul>
-<p><strong>Click 2: AI-infused QR</strong> (the cheeses become “?”)</p>
-<ul>
-<li>That gets problematic for AI-infused qualitative research: we don’t know what the cheeses look like yet.</li>
-<li>I made the buckets at the start of the talk (inductive codebook generation, deductive codebook application, synthetic data generation) so the uses are easy to follow. It’s still unclear whether everyone would call a given use “deductive codebook application.”</li>
-<li>The cheeses are still in production, and so are the cheesemaking processes.</li>
-</ul>
-<p><strong>Click 3: Judge the means</strong></p>
-<ul>
-<li>So right now we need a way to judge the quality of our cheesemaking.</li>
-<li>We focus on the means, and look at the ends only to understand whether the means were done well.</li>
-<li>After a lot of work making a lot of cheese, we can do what Tracy did and name criteria for both means and ends. That’s a very different position to work from.</li>
-</ul>
-<style type="text/css">
-span.MJX_Assistive_MathML {
-position:absolute!important;
-clip: rect(1px, 1px, 1px, 1px);
-padding: 1px 0 0 0!important;
-border: 0!important;
-height: 1px!important;
-width: 1px!important;
-overflow: hidden!important;
-display:block!important;
-}</style></aside>
 </section>
 <section id="need-for-theory-work" class="slide level2">
 <h2>Need for “Theory Work”</h2>
@@ -2221,50 +1502,6 @@ display:block!important;
 <p>“EER scholarly products are well-poised and obligated to speak to, at least, two audiences”</p>
 <p>— Huff et al., 2026, p. 3</p>
 </div>
-<aside class="notes">
-<p><strong>Entry: Theory work</strong> (Engineering | Social science, “Theory work” over the gap)</p>
-<ul>
-<li>Goncher et al. (2023) push EER toward “theory work” (p. 138), borrowing the notion from Hamann and Kosmützky (2021).</li>
-<li>Theories aren’t “sterile and disembodied knowledge” but “tools that can be used for different purposes”; working with them is a craft that “can – and should – be made explicit, maintained, and trained” (Hamann &amp; Kosmützky, 2021, p. 469, as cited in Goncher et al., 2023, p. 138).</li>
-<li>That’s the work AI-infused qualitative research needs right now.</li>
-</ul>
-<p><strong>Click 1: EER bridge</strong> (Boundary-spanning)</p>
-<ul>
-<li>EER practitioners are extremely well positioned to do it. Our training spans engineering and the social sciences (Jesiek et al., 2009).</li>
-<li>So we can bridge the conversation about how research quality changes when engineered systems enter the research process.</li>
-</ul>
-<p><strong>Click 2: Paradigm questions</strong> (How do we orient to AI? What role does AI play?)</p>
-<ul>
-<li>Theory work brings paradigmatic questions with it right away.</li>
-<li>We’ve already been here with transcription quality: Maton works in a critical realist frame, and we used his three relations.</li>
-<li>Now we have to be explicit: how are we orienting toward AI systems, and what role are they serving in our research processes?</li>
-</ul>
-<p><strong>Click 3: Conceptual heavy lifting</strong> (Meaning-making?; questions slide up → Manuscript 2 framework)</p>
-<ul>
-<li>As we saw with Jowsey et al. (2025), there are already many concerns about whether AI systems can do the interpretive, theory-laden, meaning-making practices of scholarly research.</li>
-<li>Manuscript 2 takes that on directly. It does the conceptual heavy lifting: a theoretical framework for thinking about AI-infused qualitative research quality.</li>
-<li>That’s what the next few slides build.</li>
-</ul>
-<p><strong>Click 4: Two audiences</strong> (Huff et al., 2026)</p>
-<ul>
-<li>Recent editorials call on EER to look outward. Huff et al. (2026) argue “EER scholarly products are well-poised and obligated to speak to, at least, two audiences simultaneously”: engineering education and “the broader social science fields” (p. 3).</li>
-<li>That’s what I hope to do here. AI-infused qualitative research quality is not just an engineering problem.</li>
-</ul>
-<p><strong>Click 5: 160 pages</strong> (joke)</p>
-<ul>
-<li>And that’s why my proposal was 160 pages: talking to that many audiences at once takes room.</li>
-</ul>
-<style type="text/css">
-span.MJX_Assistive_MathML {
-position:absolute!important;
-clip: rect(1px, 1px, 1px, 1px);
-padding: 1px 0 0 0!important;
-border: 0!important;
-height: 1px!important;
-width: 1px!important;
-overflow: hidden!important;
-display:block!important;
-}</style></aside>
 </section>
 <section id="ai-infused-research-phases" class="slide level2">
 <h2>AI-Infused Research Phases</h2>
@@ -2274,29 +1511,6 @@ display:block!important;
 <div class="fragment qr-reconcile">
 
 </div>
-<aside class="notes">
-<p><strong>Entry: Reminder</strong> (same loop as earlier)</p>
-<ul>
-<li>Quick reminder of what we saw at the start: on paper, research runs a loop, but with AI systems involved the phases blend and the path goes in unpredictable directions.</li>
-<li>Every project ends up with its own tangle, and quality criteria tied to one phase or one system don’t follow you through it.</li>
-</ul>
-<p><strong>Click 1: Manuscript 2</strong> (frame + “Reconciling the variation”)</p>
-<ul>
-<li>So we need a way to talk about all this variation: to describe what happened in a given project and reconcile it with what other projects did.</li>
-<li>That’s the work Manuscript 2 takes on: a shared way to describe AI-infused research phases, so we can then ask what makes them “good.”</li>
-<li>The next few slides build that vocabulary.</li>
-</ul>
-<style type="text/css">
-span.MJX_Assistive_MathML {
-position:absolute!important;
-clip: rect(1px, 1px, 1px, 1px);
-padding: 1px 0 0 0!important;
-border: 0!important;
-height: 1px!important;
-width: 1px!important;
-overflow: hidden!important;
-display:block!important;
-}</style></aside>
 </section>
 <section id="phase-instances-and-phase-stacks" class="slide level2">
 <h2>Phase-Instances and Phase-Stacks</h2>
@@ -2312,39 +1526,6 @@ display:block!important;
 <div class="fragment ps-step" data-fragment-index="3">
 
 </div>
-<aside class="notes">
-<p><strong>Entry: The loop</strong> (same phase colors as before)</p>
-<ul>
-<li>Research is dynamic: it moves in and out of these phases, and it keeps changing as it goes.</li>
-<li>So instead of describing the whole storm at once, I take snapshots of it, like snapshots of a changing hurricane.</li>
-</ul>
-<p><strong>Click 1: Phase-instance</strong> (one orange card out of Data analysis)</p>
-<ul>
-<li>Each snapshot is a phase-instance: a more or less defined moment in the broader research process.</li>
-<li>It might be a single decision point, or a single time I sit down and write a paragraph.</li>
-</ul>
-<p><strong>Click 2: Phase-stack</strong> (cards of one phase pile up)</p>
-<ul>
-<li>Phase-instances add up into phase-stacks: stacks of instances from the same phase.</li>
-<li>A phase-stack can hold many instances, or just one.</li>
-</ul>
-<p><strong>Click 3: Over time</strong> (stacks of every phase along a time axis)</p>
-<ul>
-<li>Stretched out over time, the project is a series of these packets.</li>
-<li>Literature review and data collection sit more toward the beginning; data analysis and writing take over toward the end.</li>
-<li>But they blend and move in and out of one another as the process goes along.</li>
-</ul>
-<style type="text/css">
-span.MJX_Assistive_MathML {
-position:absolute!important;
-clip: rect(1px, 1px, 1px, 1px);
-padding: 1px 0 0 0!important;
-border: 0!important;
-height: 1px!important;
-width: 1px!important;
-overflow: hidden!important;
-display:block!important;
-}</style></aside>
 </section>
 <section id="project-stacks" class="slide level2">
 <h2>Project-Stacks</h2>
@@ -2357,32 +1538,6 @@ display:block!important;
 <div class="fragment pj-step" data-fragment-index="2">
 
 </div>
-<aside class="notes">
-<p><strong>Entry: The extended view</strong> (same phase-stacks over time)</p>
-<ul>
-<li>Here’s that extended view over time again: many phase-stacks, early ones mostly literature review and data collection, later ones analysis and writing.</li>
-</ul>
-<p><strong>Click 1: Project-stack</strong> (brace over all of it)</p>
-<ul>
-<li>Taken together, these phase-stacks form a project-stack: more or less, a research project.</li>
-</ul>
-<p><strong>Click 2: Preparation and Synthesis</strong> (bookends)</p>
-<ul>
-<li>Before and after the project-stack I add two more: preparation and synthesis.</li>
-<li>Preparation is the transition into a research project; synthesis is the transition out of one.</li>
-<li>These will become important later.</li>
-</ul>
-<style type="text/css">
-span.MJX_Assistive_MathML {
-position:absolute!important;
-clip: rect(1px, 1px, 1px, 1px);
-padding: 1px 0 0 0!important;
-border: 0!important;
-height: 1px!important;
-width: 1px!important;
-overflow: hidden!important;
-display:block!important;
-}</style></aside>
 </section>
 <section id="adding-ai-to-the-stack" class="slide level2">
 <h2>Adding AI to the Stack</h2>
@@ -2401,44 +1556,6 @@ display:block!important;
 <div class="fragment ai-step" data-fragment-index="4">
 
 </div>
-<aside class="notes">
-<p><strong>Entry: One phase-instance</strong> (the orange Data analysis card, zoomed in)</p>
-<ul>
-<li>To bring AI in, I zoom in on a single phase-instance: one moment of data analysis.</li>
-<li>Remember the distinction from the start of the talk: the model vs. the system. Here I call them the <em>technical</em> model and the <em>configured</em> system: technical and configured, for short.</li>
-</ul>
-<p><strong>Click 1: Technical</strong> (the model, the weights)</p>
-<ul>
-<li>The technical model is the trained model itself.</li>
-<li>The questions here are about the model: Why would we select this model? What biases does it carry from its training data? How and where can we host it: locally, on a university server, through a commercial API?</li>
-</ul>
-<p><strong>Click 2: Configured</strong> (the system wraps around the model)</p>
-<ul>
-<li>The configured system is everything wrapped around that model: the prompt, the context and retrieval, tools and memory, the interface.</li>
-<li>Same technical model, different configuration, different behavior.</li>
-</ul>
-<p><strong>Click 3: Researcher</strong> (arrows to both)</p>
-<ul>
-<li>And the researcher interfaces with both: directly with the configured system, and through it with the technical model.</li>
-<li>Both pieces sit <em>inside</em> the phase-instance. They are part of that moment of research, not something outside it.</li>
-</ul>
-<p><strong>Click 4: AI-infused phase-stack</strong> (the instance shrinks into one card in a stack)</p>
-<ul>
-<li>Now zoom back out. That instance is one card in a phase-stack.</li>
-<li>Some instances in the stack use AI, some don’t: the plain cards are just the researcher.</li>
-<li>But as long as some of them do, the phase-stack as a whole is AI-infused.</li>
-</ul>
-<style type="text/css">
-span.MJX_Assistive_MathML {
-position:absolute!important;
-clip: rect(1px, 1px, 1px, 1px);
-padding: 1px 0 0 0!important;
-border: 0!important;
-height: 1px!important;
-width: 1px!important;
-overflow: hidden!important;
-display:block!important;
-}</style></aside>
 </section>
 <section id="ai-infused-qr-project-stack" class="slide level2">
 <h2>AI-Infused QR Project-Stack</h2>
@@ -2448,30 +1565,6 @@ display:block!important;
 <div class="fragment aj-step" data-fragment-index="1">
 
 </div>
-<aside class="notes">
-<p><strong>Entry: The project-stack</strong> (every card shows a researcher)</p>
-<ul>
-<li>Back to the full project-stack, with preparation and synthesis at either end.</li>
-<li>Every phase-instance has a researcher in it: that small figure on each card.</li>
-</ul>
-<p><strong>Click 1: AI-infused project-stack</strong> (configured + technical icons pop onto some cards)</p>
-<ul>
-<li>AI shows up in some phase-instances and not others, distributed across phases and across time.</li>
-<li>Where it does, the same pairing is there: a configured system wrapped around a technical model, with the researcher working with both.</li>
-<li>Where it doesn’t, it’s the researcher alone.</li>
-<li>Taken together, that makes this an AI-infused project-stack, even though most of the individual moments may not involve AI at all.</li>
-</ul>
-<style type="text/css">
-span.MJX_Assistive_MathML {
-position:absolute!important;
-clip: rect(1px, 1px, 1px, 1px);
-padding: 1px 0 0 0!important;
-border: 0!important;
-height: 1px!important;
-width: 1px!important;
-overflow: hidden!important;
-display:block!important;
-}</style></aside>
 </section>
 <section id="returning-to-qualitative-research-quality" class="slide level2">
 <h2>Returning to Qualitative Research Quality</h2>
@@ -2484,37 +1577,6 @@ display:block!important;
 <div class="fragment cz-step" data-fragment-index="2">
 
 </div>
-<aside class="notes">
-<p><strong>Entry: Cheesemaking</strong> (the AI-infused project-stack, ending in a “?” cheese)</p>
-<ul>
-<li>Back to Tracy (2010) and the cheese. Remember where we left it: for AI-infused QR the cheeses are still in production, so right now we have to judge the cheesemaking.</li>
-<li>That’s what the project-stack describes: the cheesemaking. The means, laid out across the phases, from preparation to synthesis.</li>
-<li>And at the end, the cheese is still in progress.</li>
-</ul>
-<p><strong>Click 1: Theory work</strong> (AI pieces pulse across the phases)</p>
-<ul>
-<li>So this vocabulary is the theory work I said we needed.</li>
-<li>It shows where, and how, AI systems are working with researchers to make meaning across the research phases: in which phase-instances, through which configured system, around which technical model.</li>
-</ul>
-<p><strong>Click 2: Shared vocabulary</strong> (Projects A, B, C on the same terms)</p>
-<ul>
-<li>But it does something more: it lets us talk about different projects on similar terms.</li>
-<li>Project A, B, and C look nothing alike. Different phases, different amounts of AI, different places it shows up. Different traditions.</li>
-<li>But we can describe all of them with the same words: phase-instance, phase-stack, project-stack, technical, configured.</li>
-<li>That’s what Tracy’s cheesemakers have: separating “‘preparation process’ and ‘final texture’” gives “a universal and simple criterion that allows cheesemakers in different traditions to learn from, admire, and dialogue with each other” (Tracy, 2010, p. 839).</li>
-<li>This vocabulary is a start on that for AI-infused cheesemaking.</li>
-</ul>
-<style type="text/css">
-span.MJX_Assistive_MathML {
-position:absolute!important;
-clip: rect(1px, 1px, 1px, 1px);
-padding: 1px 0 0 0!important;
-border: 0!important;
-height: 1px!important;
-width: 1px!important;
-overflow: hidden!important;
-display:block!important;
-}</style></aside>
 </section>
 <section id="a-possible-model-the-guide-llm-checklist" class="slide level2">
 <h2>A Possible Model? The GUIDE-LLM Checklist</h2>
@@ -2579,36 +1641,6 @@ Locate disclosures in the AI-infused project-stack
 </div>
 </div>
 </div>
-<aside class="notes">
-<p><strong>Entry: An existing starting point</strong></p>
-<ul>
-<li>This is not a blank slate. Feuerriegel and colleagues offer GUIDE-LLM, a reporting checklist for behavioral research that uses LLMs.</li>
-<li>It includes 14 core reporting items, plus 8 add-ons when they apply. The asterisk marks those add-ons here.</li>
-</ul>
-<p><strong>Checklist: What it asks researchers to disclose</strong></p>
-<ul>
-<li>It begins with scope: what the LLM does in the project and how automated that work is.</li>
-<li>It then asks for enough technical detail to reconstruct the technical model and configured system: the exact model, access mode, configuration, customization, memory, and prompts.</li>
-<li>It also makes disclosure reflexive: handling of sensitive data, human validation, post-processing, bias, transcripts, reproducibility, and competing interests.</li>
-</ul>
-<p><strong>Mapping: Where those disclosures live</strong></p>
-<ul>
-<li>The checklist overlaps substantially with the project-stack framing. System selection can begin in preparation, but its details become meaningful in the phase-instances that actually use an LLM.</li>
-<li>Scope, system configuration, prompts, data handling, validation, and preserved materials describe particular AI-infused phase-instances.</li>
-<li>Scope, bias, transcripts, and interests extend across the project; reproducibility is both maintained in the instances and assembled in synthesis.</li>
-<li>But GUIDE-LLM does not itself give us the temporal, phase-located account. That is the contribution of the project-stack: it lets us ask when a disclosure became consequential and how it shaped a particular research practice.</li>
-</ul>
-<style type="text/css">
-span.MJX_Assistive_MathML {
-position:absolute!important;
-clip: rect(1px, 1px, 1px, 1px);
-padding: 1px 0 0 0!important;
-border: 0!important;
-height: 1px!important;
-width: 1px!important;
-overflow: hidden!important;
-display:block!important;
-}</style></aside>
 </section>
 <section id="guide-llm-is-insufficient" class="slide level2">
 <h2>GUIDE-LLM Is Insufficient</h2>
@@ -2630,39 +1662,6 @@ GUIDE-LLM names useful <em>things</em> to describe. Watch where those things ari
 <div class="reflexive-limit fragment fade-up current-visible" data-fragment-index="3">
 <p><strong>GUIDE-LLM is insufficient.</strong> It is a partial description of the cheesemaking: a prompt to ask what matters, when, and how much description is enough.</p>
 </div>
-<aside class="notes">
-<p><strong>Entry: The GUIDE-LLM checklist is useful, but incomplete</strong></p>
-<ul>
-<li>GUIDE-LLM gives us useful items to look for. It tells us that LLM use, configuration, prompts, validation, bias, and reproducibility are the kinds of things a researcher may need to describe.</li>
-<li>But a checklist can make those descriptions look like detached properties of a project. They are not. They arise in particular moments of research practice.</li>
-</ul>
-<p><strong>Click 1: Phase-instances</strong></p>
-<ul>
-<li>Look at the individual moments where AI is actually in use. This is where the technical model, configured system, prompts, data, validation, and preserved materials become concrete.</li>
-<li>The checklist gives us some useful prompts for describing those moments, but it does not tell us how to understand their importance in the practice.</li>
-</ul>
-<p><strong>Click 2: Across the project-stack</strong></p>
-<ul>
-<li>Other questions cannot be located in a single moment: the distributed role of AI, patterns of bias, the interaction history, and competing interests become visible only across the project-stack.</li>
-<li>This is why a flat list is inadequate. The relevant questions shift as the project moves, and some are only knowable retrospectively.</li>
-</ul>
-<p><strong>Click 3: The limit of the guide</strong></p>
-<ul>
-<li>Ultimately, GUIDE-LLM is insufficient for reflexive AI-infused qualitative research. It is a partial description of the cheesemaking, not a standard for judging whether the cheesemaking was good.</li>
-<li>It gives an indication of the kinds of things a cheesemaker might talk about. It does not tell us what we need to describe, how we should describe it, or how sufficiently that description has to travel across the project-stack.</li>
-<li>The next move is to develop a reflexive account that can make those judgments explicit and open to scrutiny.</li>
-</ul>
-<style type="text/css">
-span.MJX_Assistive_MathML {
-position:absolute!important;
-clip: rect(1px, 1px, 1px, 1px);
-padding: 1px 0 0 0!important;
-border: 0!important;
-height: 1px!important;
-width: 1px!important;
-overflow: hidden!important;
-display:block!important;
-}</style></aside>
 </section>
 <section id="reflexive-ai-infused-qualitative-research" class="slide level2">
 <h2>“Reflexive” AI-Infused Qualitative Research</h2>
@@ -2690,45 +1689,6 @@ display:block!important;
 <p>“The researcher remains responsible for the ‘how’, ‘why’, and ‘so what’”</p>
 <p>— Nguyen-Trung &amp; Friese, 2026, p. 12</p>
 </div>
-<aside class="notes">
-<p><strong>Entry: The dialogic space</strong> (Researcher | AI system; Social, Cultural, Historical, Material)</p>
-<ul>
-<li>Now the fun business of reflexivity. GUIDE-LLM is insufficient for AI-infused QR practitioners because it doesn’t directly target the paradigmatic implications of researchers’ AI use. So researchers have only a vague sense of how to judge their in-progress cheeses.</li>
-<li>Recent scholars examine the making and handling of data through a dialogic space: Xu (2026) and Jordan (2026), expanding on Braun and Clarke’s reflexive thematic analysis.</li>
-<li>Xu calls for reflexive TA practices to be “enacted, refined and further expanded through an open, exploratory, and iterative human-machine dialogic process” (Xu, 2026, p. 3).</li>
-<li>Meaning-making sits in a complex web of social, cultural, historical, and material conditions that mediate how experience is perceived and interpreted.</li>
-</ul>
-<p><strong>Click 1: Exchanges and epistemic entities</strong></p>
-<ul>
-<li>The dialogic space (others call it the dialogic assemblage) is where fluid exchanges happen and meaning-making is constructed.</li>
-<li>AI acts as an epistemic entity, like people, though a different kind, in the processes of meaning-making.</li>
-<li>Jordan (2026): “Because the system participates more directly in meaning-making, reflexive attention extends to how it shapes the terms of interpretation and the researcher’s claims to authorship and epistemic authority” (p. 2).</li>
-<li>It becomes incumbent on researchers to explain the how, why, and so what of the human design-and-manage loop with AI systems.</li>
-</ul>
-<p><strong>Click 2: The author structures the voices</strong></p>
-<ul>
-<li>But the dialogic framing is a little problematic: it extends from literary analysis.</li>
-<li>In literary analysis, the dialogic space is populated by many possible narratives and voices, which the writer, through the structure of their writing, lets the reader interpret.</li>
-<li>What gives clarity to that multiplicity of voices? The structure of the author.</li>
-</ul>
-<p><strong>Click 3: No author</strong></p>
-<ul>
-<li>The dialogic space between researcher and AI system lacks that external structuring. Its structure comes through the interaction itself.</li>
-<li>So what happens in the interaction accounts for the structure, and is what matters for understanding how claims come about.</li>
-<li>But the dialogic perspective doesn’t actually describe it. The how, why, and so what stay hard to describe.</li>
-<li>Nguyen-Trung and Friese (2026): AI can surface the “what,” but “the researcher remains responsible for the ‘how’, ‘why’, and ‘so what’” (p. 12).</li>
-</ul>
-<style type="text/css">
-span.MJX_Assistive_MathML {
-position:absolute!important;
-clip: rect(1px, 1px, 1px, 1px);
-padding: 1px 0 0 0!important;
-border: 0!important;
-height: 1px!important;
-width: 1px!important;
-overflow: hidden!important;
-display:block!important;
-}</style></aside>
 </section>
 <section id="reflexivitys-infinite-regress" class="slide level2">
 <h2>Reflexivity’s Infinite Regress</h2>
@@ -2756,41 +1716,6 @@ display:block!important;
 <p>“The researcher remains responsible for the ‘how’, ‘why’, and ‘so what’”</p>
 <p>— Nguyen-Trung &amp; Friese, 2026, p. 12</p>
 </div>
-<aside class="notes">
-<p><strong>Entry: Pre-AI reflexivity</strong> (Personal, Interpersonal, Methodological, Contextual)</p>
-<ul>
-<li>It’s tempting to turn to qualitative notions of reflexivity: self-reflection about who we are as researchers, our subjectivities and biases, and how our worldview shapes our research and vice versa.</li>
-<li>Olmos-Vega et al. (2023), following Walsh, outline “four overlapping and interacting dimensions of reflexive processes: personal, interpersonal, methodological and contextual” (p. 243). They guide researchers in interrogating subjectivity and contextuality.</li>
-</ul>
-<p><strong>Click 1: Not written for AI</strong></p>
-<ul>
-<li>Ultimately these come up short. They weren’t written for the world in which AI operates.</li>
-</ul>
-<p><strong>Click 2: Infinite regress</strong></p>
-<ul>
-<li>So we have the dialogic perspective and the pre-AI perspective. Neither does what we need: both open an infinite regress.</li>
-<li>An infinite regress of voices, or of introspections: how I relate to the research, how the AI relates to the research, how I relate to the AI relating to the research…</li>
-<li>We enter a whole world of possible regressions with no way out.</li>
-<li>Olmos-Vega et al. (2023) see it too. Following Lynch (2000), “overdoing reflexivity might be likened to being stuck in a ‘hall of mirrors’” (p. 248). “When have we done enough reflexivity? When does it end? The disheartening answer might be ‘never’” (p. 248).</li>
-</ul>
-<p><strong>Click 3: A new reflexivity</strong></p>
-<ul>
-<li>We need a new type of reflexivity: a new way of inspecting how we affect research and how research affects us.</li>
-<li>One that breaks through the multiplicity and gives structure for describing the how, why, and so what of the meaning-making interactions between researchers and AI systems in AI-infused phase-instances.</li>
-<li>Olmos-Vega et al. offer a way out: “a way to check the sufficiency of reflexivity practices is to examine the final manuscript” (p. 248). Reflexivity is enough when it shows up in what readers can check.</li>
-<li>That’s the bridge to refutable reflexivity: reflexive accounts written so readers can test them.</li>
-</ul>
-<style type="text/css">
-span.MJX_Assistive_MathML {
-position:absolute!important;
-clip: rect(1px, 1px, 1px, 1px);
-padding: 1px 0 0 0!important;
-border: 0!important;
-height: 1px!important;
-width: 1px!important;
-overflow: hidden!important;
-display:block!important;
-}</style></aside>
 </section>
 <section id="refutable-reflexivity" class="slide level2">
 <h2>Refutable Reflexivity</h2>
@@ -2812,63 +1737,6 @@ display:block!important;
 <div class="fragment rr-step" data-fragment-index="5">
 
 </div>
-<aside class="notes">
-<p><strong>Entry: AI-infused project-stack</strong> (preparation through synthesis, AI in some phase-instances)</p>
-<ul>
-<li>Here’s where the rubber meets the road.</li>
-<li>We don’t have an existing notion of reflexivity we can rely on for AI-infused QR. We need a way of thinking about how we as researchers affect the cheesemaking, and how the cheesemaking affects us.</li>
-<li>And it’s more than that one piece: we don’t fully grasp the larger research enterprise we’re working toward. It’s also about inspecting how the research evolves and where it’s taking us, even though that’s partly out of our control.</li>
-<li>So we frame AI-infused QR with <em>describing the cheesemaking</em> front of mind.</li>
-</ul>
-<p><strong>Click 1: Accountable by design</strong> (a Reflexivity panel feeds the traceability and justifiability tracks, which draw back under every stack)</p>
-<ul>
-<li>This is where the reflexive piece comes back in. We aren’t throwing out pre-AI reflexivity; we’re reincorporating it.</li>
-<li>The dimensions: personal, interpersonal, methodological, and contextual (Olmos-Vega et al., 2023, following Walsh).</li>
-<li>Across the relations: objectifying (knower to object), social (knower to knowledge), and epistemic (knowledge to object) (Maton, 2003; the same three relations from the transcription model).</li>
-<li>The social relation is what we usually mean by positionality.</li>
-<li>All of that lives inside traceability and justifiability. It’s not a separate exercise.</li>
-<li>Traceability: the sorts of things you program the system to log. Every prompt, every output, every configuration, across every phase-instance and phase-stack.</li>
-<li>Justifiability: the sorts of things you note. Memos and notes on your choices as you go, written with those reflexive dimensions and relations in mind.</li>
-<li>Both start at preparation, before any analysis. Baked in a priori: accountable by design.</li>
-</ul>
-<p><strong>Click 2: Selective judgment builds the decision chain</strong> (three phase-stacks chosen, the rest dim; a chain A to E forms above, each node dropping to its stack)</p>
-<ul>
-<li>But we can’t explain every decision to readers. There are far too many, and many are unknown even to us.</li>
-<li>So researchers use selective judgment, like selecting quotes for a qualitative manuscript. We choose the phase-instances and phase-stacks where the cheese was actually getting made.</li>
-<li>Selective judgment is what constructs the research process as a series of decisions: a decision chain.</li>
-<li>In reality the process isn’t such a clear-cut series of decisions. We construct it like that.</li>
-<li>And because we construct it, we have to be very judicious about how we reconstruct that chain.</li>
-<li>The tracks underneath are the raw material; the chain is the account we build from them.</li>
-</ul>
-<p><strong>Click 3: Into the manuscript</strong> (selected cards fly into the page with trace + justify lines)</p>
-<ul>
-<li>For each chosen instance, we explain how it came about (trace) and why we did it and what it’s meant to show (justify).</li>
-<li>Key piece: this is not wholly dependent on whichever models were used. We’re working toward processes, not model-dependent processes.</li>
-</ul>
-<p><strong>Click 4: Manuscript, appendix, repository</strong> (chain stays on top; tracks feed the repository below; each link fills with trace + justify)</p>
-<ul>
-<li>The goal is to reconstruct the chain at the highest fidelity we can, with an eye toward traceability and justifiability.</li>
-<li>The manuscript carries the selected instances. The appendix carries the detailed descriptions behind each one. The repository holds everything we logged: prompts, logs, outputs, configurations, and memos.</li>
-<li>Every link in the chain is now backed by a trace and a justification, at whatever depth the reader needs.</li>
-</ul>
-<p><strong>Click 5: Refutable</strong> (a question pops over every link; “Open to scrutiny”)</p>
-<ul>
-<li>Here’s the refutable piece: you let that decision chain be open to scrutiny.</li>
-<li>Others can ask how you went from A to B, B to C, C to D, D to E, and so on.</li>
-<li>And at each of those steps, they can judge whether sufficient reflexive judgment was applied.</li>
-<li>If a step doesn’t hold up, they can refute it. That’s refutable reflexivity: reflexive accounts written so readers can test them.</li>
-</ul>
-<style type="text/css">
-span.MJX_Assistive_MathML {
-position:absolute!important;
-clip: rect(1px, 1px, 1px, 1px);
-padding: 1px 0 0 0!important;
-border: 0!important;
-height: 1px!important;
-width: 1px!important;
-overflow: hidden!important;
-display:block!important;
-}</style></aside>
 </section>
 <section id="manuscript-2-theory-work" class="slide level2">
 <h2>Manuscript 2: Theory Work</h2>
@@ -2947,55 +1815,6 @@ Theory work
 <div class="m2-good fragment fade-up" data-fragment-index="7">
 <p><strong>“Good” AI-infused QR:</strong> refutable reflexivity, pursued, manifested, and described throughout the research process, so the work can be trusted</p>
 </div>
-<aside class="notes">
-<p><strong>Entry: Wrapping up Manuscript 2</strong> (empty grid; two rows, Problems and Theory work)</p>
-<ul>
-<li>That’s the theory work of Manuscript 2. Six pieces: three problems we started with, three things we now have.</li>
-</ul>
-<p><strong>Click 1: Tangled research phases</strong> (the research loop, phases blending)</p>
-<ul>
-<li>AI-infused qualitative research is messy to describe. On paper research runs a loop; with AI systems in the phases, the loop tangles and every project ends up its own path.</li>
-</ul>
-<p><strong>Click 2: Unreconciled AI uses</strong> (inductive codebook generation, deductive codebook application, synthetic data generation)</p>
-<ul>
-<li>We had no way to reconcile the differences between AI-infused uses: inductive codebook generation and deductive codebook application look like different research altogether.</li>
-</ul>
-<p><strong>Click 3: Quality doesn’t port</strong> (Manuscript 1 qualities transformed, new ones added)</p>
-<ul>
-<li>Manuscript 1 showed we can’t just port existing notions of quality. They get transformed, and new concerns get added. We need new ways to account for what AI does to the process.</li>
-</ul>
-<p><strong>Click 4: Project-stack vocabulary</strong> (Projects A, B, C on the same terms)</p>
-<ul>
-<li>Now we have a visual, lexical vocabulary: phase-instance, phase-stack, project-stack, technical, configured.</li>
-<li>It describes the tangle, and it lets very different projects be discussed on similar terms. That’s the reconciling we were missing.</li>
-</ul>
-<p><strong>Click 5: Disclosures located in the stack</strong> (GUIDE-LLM items mapped onto AI-infused phase-instances)</p>
-<ul>
-<li>We can locate what a checklist like GUIDE-LLM (Feuerriegel et al., 2026) asks researchers to disclose. That checklist shows recognition across disciplines of the disclosures AI-infused research needs.</li>
-<li>The project-stack adds where and when those disclosures become consequential.</li>
-</ul>
-<p><strong>Click 6: Refutable reflexivity</strong> (trace + justify, manuscript / appendix / repository)</p>
-<ul>
-<li>And we can conceptualize the reflexivity these designs need: refutable reflexivity. Accountable by design, selective in what we describe, open to scrutiny.</li>
-<li>That gives us a way to describe and orient toward “good” AI-infused QR.</li>
-</ul>
-<p><strong>Click 7: “Good” AI-infused QR</strong> (banner under the grid)</p>
-<ul>
-<li>So, coming back to the question: what makes AI-infused QR “good”?</li>
-<li>Good is the pursuit of refutable reflexivity throughout an AI-infused research process. And not just the pursuit: manifesting it in the project-stack and describing it, so readers can check it.</li>
-<li>That is what makes such work trustworthy. Manuscript 3 puts it into practice.</li>
-</ul>
-<style type="text/css">
-span.MJX_Assistive_MathML {
-position:absolute!important;
-clip: rect(1px, 1px, 1px, 1px);
-padding: 1px 0 0 0!important;
-border: 0!important;
-height: 1px!important;
-width: 1px!important;
-overflow: hidden!important;
-display:block!important;
-}</style></aside>
 </section>
 <section id="manuscript-3-putting-ai-infused-qr-research-quality-into-practice" class="slide level2" data-background-color="#E5751F">
 <h2>Manuscript 3: Putting AI-Infused QR Research Quality into Practice</h2>
@@ -3014,39 +1833,6 @@ display:block!important;
 <div class="fragment hc-step" data-fragment-index="3">
 
 </div>
-<aside class="notes">
-<p><strong>Entry: Expectations | Practice</strong> (Manuscript 2 on one side, the research context on the other, a gap between)</p>
-<ul>
-<li>Manuscript 2 gave us a way to describe good AI-infused QR: refutable reflexivity across a project-stack.</li>
-<li>But outlining good cheesemaking isn’t the same as making cheese. To really understand what refutable reflexivity entails, we have to put it into practice.</li>
-</ul>
-<p><strong>Click 1: Hermeneutic circle</strong> (Deploy over the top, Refine underneath; Gadamer, <em>Truth and Method</em>)</p>
-<ul>
-<li>This is informed by Hans-Georg Gadamer’s <em>Truth and Method</em> (1960/2004) and the hermeneutic circle, which he builds from Heidegger.</li>
-<li>Interpretation works as a loop: we form expectations, deploy them in practice, and practice sends us back with new, refined expectations.</li>
-<li>We go in and out of the research context. It holds anywhere there’s a gap between theory and practice.</li>
-</ul>
-<p><strong>Click 2: Refined expectations</strong> (each lap through practice refines the expectations)</p>
-<ul>
-<li>Each pass through practice changes what we expect, and what we expect changes how we enter practice next time.</li>
-<li>That’s what Manuscript 3 does for refutable reflexivity: take the expectations from Manuscript 2 into a real project and come back with sharper ones.</li>
-</ul>
-<p><strong>Click 3: Manuscript 3, one task</strong> (circle narrows to one AI-infused QR task)</p>
-<ul>
-<li>So in Manuscript 3, we apply that loop to one task, to understand what refutable reflexivity looks like in practice.</li>
-<li>Which raises the question: what task should we do? That’s the next piece, choosing a good task.</li>
-</ul>
-<style type="text/css">
-span.MJX_Assistive_MathML {
-position:absolute!important;
-clip: rect(1px, 1px, 1px, 1px);
-padding: 1px 0 0 0!important;
-border: 0!important;
-height: 1px!important;
-width: 1px!important;
-overflow: hidden!important;
-display:block!important;
-}</style></aside>
 </section>
 <section id="identifying-an-appropriate-ai-infused-qr-task" class="slide level2">
 <h2>Identifying an Appropriate AI-Infused QR Task</h2>
@@ -3068,46 +1854,6 @@ display:block!important;
 <div class="fragment tf-step" data-fragment-index="5">
 
 </div>
-<aside class="notes">
-<p><strong>Entry: Which task?</strong> (four criteria, dimmed; an empty task frame)</p>
-<ul>
-<li>Four things make a task a good fit for putting refutable reflexivity into practice.</li>
-</ul>
-<p><strong>Click 1: Contained project-stack</strong> (frame goes solid: preparation, phase-stacks, synthesis)</p>
-<ul>
-<li>First, it should be scoped to a project-stack that is more or less contained.</li>
-<li>Refutable reflexivity means describing the entire project-stack. If the project sprawls, we can’t describe it end to end, and the exercise doesn’t make sense.</li>
-</ul>
-<p><strong>Click 2: Spans research phases</strong> (cards take phase colors)</p>
-<ul>
-<li>Second, it should still encompass different research phases, so we can talk about different phase-instances, not just one moment of analysis.</li>
-</ul>
-<p><strong>Click 3: Fits the vocabulary</strong> (AI badges; phase-instance, phase-stack, project-stack, technical, configured)</p>
-<ul>
-<li>Third, it should let us use the vocabulary we’ve developed so far: phase-instances, phase-stacks, project-stacks, and the technical and configured sides of the AI in them.</li>
-</ul>
-<p><strong>Click 4: Technically simple</strong> (multi-agent workflow appears)</p>
-<ul>
-<li>Fourth, the AI system itself shouldn’t be too technically complicated.</li>
-<li>Quick definitions: an <em>agent</em> is an LLM given tools and a loop. It plans a step, acts (searches, runs code, writes a file), looks at the result, and decides what to do next on its own. A <em>multi-agent workflow</em> chains several of these, handing work between them, e.g., one agent codes, another reviews, a third reconciles.</li>
-<li>Each agent is its own configured system, and their interactions multiply what we’d have to trace and justify. That’s a lot to flesh out.</li>
-</ul>
-<p><strong>Click 5: One configured system</strong> (multi-agent parked as “Later”; one LLM or DM; criterion 4 checked)</p>
-<ul>
-<li>If we isolate the task to a single LLM, or a single decision model, doing one task with one prompting scheme (one technically configured system), we can really get into that one system.</li>
-<li>That makes it a proof of concept, something we’d look to scale later on.</li>
-</ul>
-<style type="text/css">
-span.MJX_Assistive_MathML {
-position:absolute!important;
-clip: rect(1px, 1px, 1px, 1px);
-padding: 1px 0 0 0!important;
-border: 0!important;
-height: 1px!important;
-width: 1px!important;
-overflow: hidden!important;
-display:block!important;
-}</style></aside>
 </section>
 <section id="data-source" class="slide level2">
 <h2>Data Source</h2>
@@ -3117,31 +1863,6 @@ display:block!important;
 <div class="fragment fd-step" data-fragment-index="1">
 
 </div>
-<aside class="notes">
-<p><strong>Entry: The CAREER dataset</strong> (NSF CAREER banner; 169 dots fill in; 169 instructors, 25 institutions, 20 disciplines; hour-long semi-structured interviews)</p>
-<ul>
-<li>The data come from Andrew Katz’s NSF CAREER award, <em>Minds and Machines: Exploring Engineering Faculty Member Mental Models of Generative AI and Instructional Decisions</em> (Award #2339702; VT IRB #24-572).</li>
-<li>The project explores how engineering instructors think about GenAI for teaching, learning, and assessment.</li>
-<li>So far, 169 instructors from 25 institutions and 20 disciplines have done an hour-long, semi-structured interview with our team.</li>
-<li>The protocol draws on mental models (Gentner &amp; Stevens, 1983) and the Theory of Planned Behavior (Ajzen, 1991).</li>
-</ul>
-<p><strong>Click 1: One interview</strong> (one dot opens into an hour of topic bands)</p>
-<ul>
-<li>Each dot is one hour-long conversation.</li>
-<li>The protocol moves through what GenAI is (its state, form, function, and purpose), how instructors use it themselves, and what it means for student learning, teaching, assessment, and higher education.</li>
-<li>Keep this strip in mind. Instructors talk about GenAI for the whole hour, not only when we ask them to define it.</li>
-</ul>
-<style type="text/css">
-span.MJX_Assistive_MathML {
-position:absolute!important;
-clip: rect(1px, 1px, 1px, 1px);
-padding: 1px 0 0 0!important;
-border: 0!important;
-height: 1px!important;
-width: 1px!important;
-overflow: hidden!important;
-display:block!important;
-}</style></aside>
 </section>
 <section id="previous-analysis-2026-asee-annual-conference" class="slide level2">
 <h2>Previous Analysis – 2026 ASEE Annual Conference</h2>
@@ -3161,44 +1882,6 @@ display:block!important;
 <p>“If you had to think of an analogy or metaphor to describe GenAI to someone, what would you say?”</p>
 <p>— Interview protocol; Gerhardt et al., 2026</p>
 </div>
-<aside class="notes">
-<p><strong>Entry: The subset</strong> (57 of 169 dots light up; 57 instructors, 7 universities, 17 disciplines; Spring 2025)</p>
-<ul>
-<li>At ASEE this year, Kylee Shiekh, Andrew, Ben Chaback, and I presented “It’s like ‘X’” (Gerhardt et al., 2026), on the figurative language engineering instructors use to describe GenAI.</li>
-<li>That paper used the 57 interviews collected in Spring 2025: 7 universities, 17 disciplines.</li>
-</ul>
-<p><strong>Click 1: One question</strong> (the interview strip dims; one sliver lights)</p>
-<ul>
-<li>From each of those interviews we analyzed the response to a single question: “If you had to think of an analogy or metaphor to describe GenAI to someone, what would you say?” Interviewers probed, but only that exchange was coded.</li>
-<li>The grounding is conceptual metaphor theory: metaphors structure understanding (Lakoff &amp; Johnson, 1980). How instructors describe GenAI shapes how they approach it, and how their students come to understand it.</li>
-</ul>
-<p><strong>Click 2: Three coding passes</strong> (68 codes → 48 codes → 5 continua; V1 metaphor examples vs. V3 dimensions)</p>
-<ul>
-<li>Version 1: 68 metaphors and analogies gathered from the literature, organized with Maas’s (2023) five-dimension taxonomy (essence, operation, relation, function, impact), applied deductively while letting new codes emerge.</li>
-<li>These were things GenAI is <em>like</em>: a black box, a stochastic parrot, a next-word predictor, a calculator, a copilot, a mirror, a librarian, a wave or tsunami, a double-edged sword, a magician.</li>
-<li>The final codebook isn’t a list of metaphors. It’s five dimensions those metaphors position GenAI on. “Calculator” and “stochastic parrot” both land on the limited, mechanical side; “copilot” lands on collaborative partnership.</li>
-<li>Version 2: consolidated to 48 codes, applied to all 57 responses, 417 coded segments.</li>
-<li>Version 3: five continua, each with three positions. Instructors didn’t fall into neat stances, so we coded positions along each dimension.</li>
-<li>After each pass, the team member-checked code assignments and talked through coverage.</li>
-</ul>
-<p><strong>Click 3: What instructors said</strong> (five continua; dot size is the share of coded responses)</p>
-<ul>
-<li>Ontology: social being 54.2%, technical object 44.1%, environmental force 1.7%.</li>
-<li>Epistemology, operation, relationship, and power and capability split in the same way: no one dominant model.</li>
-<li>The headline: instructors in the same department, in the same semester, under the same policies, built different models of what GenAI is and does.</li>
-<li>That Version 3 codebook is what Manuscript 3 picks up.</li>
-</ul>
-<style type="text/css">
-span.MJX_Assistive_MathML {
-position:absolute!important;
-clip: rect(1px, 1px, 1px, 1px);
-padding: 1px 0 0 0!important;
-border: 0!important;
-height: 1px!important;
-width: 1px!important;
-overflow: hidden!important;
-display:block!important;
-}</style></aside>
 </section>
 <section id="limitations-of-previous-analysis" class="slide level2">
 <h2>Limitations of Previous Analysis</h2>
@@ -3236,65 +1919,6 @@ display:block!important;
 <p>“metaphor is pervasive in everyday life, not just in language but in thought and action”</p>
 <p>— Lakoff &amp; Johnson, 1980, p. 3</p>
 </div>
-<aside class="notes">
-<p><strong>Entry: Four limitations</strong> (four empty panels)</p>
-<ul>
-<li>The ASEE analysis was a useful first pass, but it has four limitations, and each one points to the task for Manuscript 3.</li>
-</ul>
-<p><strong>Click 1: 57 of 169</strong> (34% of the dataset)</p>
-<ul>
-<li>We analyzed 57 of the 169 instructors, about 34%.</li>
-<li>We don’t know whether the patterns in the paper hold for the larger population.</li>
-</ul>
-<p><strong>Click 2: All 169</strong> (gray dots turn teal; chip)</p>
-<ul>
-<li>The task covers every instructor: all 169, not 57.</li>
-</ul>
-<p><strong>Click 3: Too few to compare disciplines</strong> (discipline counts from 1 to 9)</p>
-<ul>
-<li>With 57 people spread over 17 disciplines, most disciplines have one to five instructors. That’s too few to compare within or across disciplines.</li>
-<li>For example, instructors in biomedical-leaning disciplines might use the social being frame more, while computer scientists might see GenAI as a technical object. We can’t tell from this sample.</li>
-</ul>
-<p><strong>Click 4: Within + across disciplines</strong> (bars double; chip)</p>
-<ul>
-<li>With all 169, the discipline counts roughly triple, enough to compare within and across disciplines.</li>
-</ul>
-<p><strong>Click 5: One interview question</strong> (one sliver of an hour)</p>
-<ul>
-<li>The analysis rests on one question.</li>
-<li>Conceptual metaphor theory says figurative language isn’t something people produce only when asked for a metaphor; it shapes how they reason (Lakoff &amp; Johnson, 1980). Instructors reason about GenAI through figurative language for the whole hour.</li>
-<li>So we should look for figurative language across the entire interview, not only in answers to one question.</li>
-</ul>
-<p><strong>Click 6: Whole interview</strong> (teal ticks across the hour; chip)</p>
-<ul>
-<li>The task looks for figurative language across the whole interview, not one answer.</li>
-</ul>
-<p><strong>Click 7: One coder</strong> (just me)</p>
-<ul>
-<li>I was the single coder.</li>
-<li>More coders, even if some are AI systems, give us a check on the quality of the codebook application, and more chances for peer debriefing as the analysis grows.</li>
-</ul>
-<p><strong>Click 8: Human + AI coders</strong> (crew + AI badge; chip)</p>
-<ul>
-<li>Additional coders, human and AI, check the codebook application and give more peer debriefing.</li>
-</ul>
-<p><strong>Click 9: What the task adds</strong> (all four cards back; banner)</p>
-<ul>
-<li>Each limitation points to the same task: a deductive codebook application.</li>
-<li>The codebook already exists. We apply it to snippets from every interview, all 169 instructors, with additional coders.</li>
-<li>That widens what we analyze and what we can say about how instructors describe GenAI.</li>
-</ul>
-<style type="text/css">
-span.MJX_Assistive_MathML {
-position:absolute!important;
-clip: rect(1px, 1px, 1px, 1px);
-padding: 1px 0 0 0!important;
-border: 0!important;
-height: 1px!important;
-width: 1px!important;
-overflow: hidden!important;
-display:block!important;
-}</style></aside>
 </section>
 <section id="proposed-ai-infused-qr-task-deductive-codebook-application" class="slide level2">
 <h2>Proposed AI-Infused QR Task: Deductive Codebook Application</h2>
@@ -3320,49 +1944,6 @@ display:block!important;
 <p>“work is conducted iteratively, and the process involves zooming out to the aerial view, and zooming in to the depth view, simultaneously”</p>
 <p>— Weller et al., 2023, p. 24</p>
 </div>
-<aside class="notes">
-<p><strong>Entry: Breadth and depth</strong> (four steps, dimmed; a field of 169 transcripts)</p>
-<ul>
-<li>Scaling up a qualitative analysis is where Big Q qualitative methods come in. We don’t have a slide on Big Qual, and we don’t need one. What I’m borrowing is one metaphor.</li>
-<li>Weller et al. (2023), in <em>Big Qual</em>, describe a breadth-and-depth method through archaeology: four steps, each guided by the one before.</li>
-</ul>
-<p><strong>Click 1: Aerial survey</strong> (viewfinder sweeps the whole field)</p>
-<ul>
-<li>First you fly over the landscape to get an overview, the way aerial archaeologists spot old foundations in crop marks.</li>
-<li>Here that’s the CAREER dataset: 169 interviews from 25 institutions and 20 disciplines.</li>
-</ul>
-<p><strong>Click 2: Geophysical surveying</strong> (heat appears where figurative language surfaces)</p>
-<ul>
-<li>Next is a closer look at the surface, to find the areas worth investigating.</li>
-<li>For us, that’s where figurative language about GenAI shows up across whole interviews, not only in one question.</li>
-</ul>
-<p><strong>Click 3: Test pit sampling</strong> (57 slivers; the codebook rises out of them)</p>
-<ul>
-<li>Then you dig shallow test pits: small samples that show what’s there and what’s possible.</li>
-<li>The ASEE paper was our test pit: 57 instructors, one question. It gave us the codebook, and it showed us the four limitations.</li>
-</ul>
-<p><strong>Click 4: Deep excavation</strong> (codebook applied across every transcript; human and AI coders)</p>
-<ul>
-<li>With that, we zoom back out, refine our expectations, and go in deeper: apply the existing codebook to snippets from every interview, with a human and an AI coder.</li>
-<li>That’s the deductive codebook application: the AI-infused QR task for Manuscript 3.</li>
-</ul>
-<p><strong>Click 5: Zoom out ↔︎ zoom in</strong> (loop links the steps; quote)</p>
-<ul>
-<li>The key move is the loop. In Weller et al.’s words, you zoom out to the aerial view and in to the depth view, simultaneously.</li>
-<li>It’s the same back-and-forth between whole and parts as the hermeneutic circle from a few slides ago.</li>
-<li>So this isn’t scaling for its own sake, or mining for data. It’s aerial surveying: reading a dataset for what it can and can’t support. We already explored this dataset in the ASEE paper; now we use what we learned to expand it, with AI in the loop.</li>
-</ul>
-<style type="text/css">
-span.MJX_Assistive_MathML {
-position:absolute!important;
-clip: rect(1px, 1px, 1px, 1px);
-padding: 1px 0 0 0!important;
-border: 0!important;
-height: 1px!important;
-width: 1px!important;
-overflow: hidden!important;
-display:block!important;
-}</style></aside>
 </section>
 <section id="comparative-case-study" class="slide level2">
 <h2>Comparative Case Study</h2>
@@ -3384,49 +1965,6 @@ display:block!important;
 <div class="fragment cc-step" data-fragment-index="5">
 
 </div>
-<aside class="notes">
-<p><strong>Entry: Comparative case study</strong> (two cases, qualitative + quantitative data in each, claims across cases; Goodrick, 2019)</p>
-<ul>
-<li>Now we’re into the actual experimental design.</li>
-<li>A comparative case study uses qualitative and quantitative data to generate claims about features across cases (Goodrick, 2019).</li>
-<li>The design is a feedback loop: we start from a cheese, make it two ways, compare, and come back to the cheese knowing more.</li>
-</ul>
-<p><strong>Click 1: Predefined cheese</strong> (deductive codebook application, still fuzzy; “Expectation: mimic a human coder”; same standard for both)</p>
-<ul>
-<li>In cheesemaking terms, this is a predefined cheese. Deductive codebook application means the codebook already exists, so we know roughly what we’re aiming for.</li>
-<li>But it’s still fuzzy what that cheese is. So we set an expectation up front: the AI should mimic a human coder. If it does, we have some confidence in scaling it.</li>
-<li>That expectation is the same standard for both cases. That’s what makes the comparison fair.</li>
-</ul>
-<p><strong>Click 2: AI-infused cases</strong> (Case 1 LLM-based, Case 2 DM-based)</p>
-<ul>
-<li>We implement that cheese in two different ways: an LLM-based case and a decision-model-based case.</li>
-<li>Each case is a different methodological implementation of the same task, and each could both implement refutable reflexivity and serve the larger goal of analyzing figurative language across transcripts.</li>
-</ul>
-<p><strong>Click 3: Refutable reflexivity</strong> (mixed methods in each case; each documents its project-stack)</p>
-<ul>
-<li>In each case we use mixed methods, qualitative and quantitative, and take it as far as refutable reflexivity requires: documenting the whole project-stack, every phase-instance, and how the AI was technically and configurably set up.</li>
-</ul>
-<p><strong>Click 4: Compare</strong> (“vs.”; “Better? If so, how?”)</p>
-<ul>
-<li>We evaluate both cases, and in doing so evaluate them relative to one another: is one better than the other, and if so, how?</li>
-</ul>
-<p><strong>Click 5: Back to the cheese</strong> (loop from the comparison to the cheese; the cheese comes into focus)</p>
-<ul>
-<li>This is the loop. The comparison doesn’t only tell us about the method, the cheesemaking.</li>
-<li>It also tells us about the cheese: we get a better sense of what sort of cheese we’re actually talking about, and whether it differs when it’s LLM-produced or DM-produced.</li>
-<li>So the fuzzy expectation we started with gets sharper because we made it two ways.</li>
-</ul>
-<style type="text/css">
-span.MJX_Assistive_MathML {
-position:absolute!important;
-clip: rect(1px, 1px, 1px, 1px);
-padding: 1px 0 0 0!important;
-border: 0!important;
-height: 1px!important;
-width: 1px!important;
-overflow: hidden!important;
-display:block!important;
-}</style></aside>
 </section>
 <section id="case-design" class="slide level2">
 <h2>Case Design</h2>
@@ -3445,47 +1983,6 @@ display:block!important;
 <div class="fragment cd-step" data-fragment-index="4">
 
 </div>
-<aside class="notes">
-<p><strong>Entry: Same task, two configurations</strong> (codebook into an LLM with prompts, and a DM with question sets)</p>
-<ul>
-<li>The case design is built around large language models and decision models.</li>
-<li>We implement the exact same task in an LLM configuration and in a DM configuration. The LLM operates off prompts; the decision model operates off question sets.</li>
-<li>I’ll hold off on what that entails; that’s the next two slides.</li>
-</ul>
-<p><strong>Click 1: CS instructors</strong> (34 of 169 light up; insider positionality, most affected by GenAI)</p>
-<ul>
-<li>We need a subset of the whole interviews, and I’m choosing the computer science instructors: 34 of them.</li>
-<li>Mainly positionality: as a software person, I have better insight into how CS instructors think about these systems than I would for, say, biomedical engineering. I understand the course contexts and the lessons they’re trying to teach.</li>
-<li>And computer science is disproportionately affected by AI systems. It’s very much on these instructors’ minds.</li>
-</ul>
-<p><strong>Click 2: Ground truth</strong> (whole transcripts; validation and test sets; I code them by hand)</p>
-<ul>
-<li>From those, I select interviews for a validation set and a test set.</li>
-<li>I manually code them. That’s the ground truth: a known dataset the LLMs and decision models are developed to perform well on, trying to mimic my coding.</li>
-<li>Because the ground truth has to reflect how figurative language runs through a whole conversation, the validation and test sets use entire transcripts, not excerpts.</li>
-</ul>
-<p><strong>Click 3: Snippets</strong> (34 interviews split into 3,000–4,000 snippets; each holds one description of GenAI)</p>
-<ul>
-<li>The 34 interviews get split into one- to two-sentence snippets, about 3,000 to 4,000 in total.</li>
-<li>Each snippet is defined by a single description of GenAI. This leans on discourse analysis: the phenomenon is GenAI, so I isolate the sentence where GenAI is described, and the systems analyze how GenAI is used in context to identify the frame.</li>
-</ul>
-<p><strong>Click 4: Apply and scale</strong> (snippets into the codebook; systems tuned to mimic ground truth; scale to every snippet)</p>
-<ul>
-<li>The codebook goes into the LLM and DM approaches, which analyze the snippets.</li>
-<li>Performance on the validation and test sets gives us some confidence that we can scale to the entire corpus.</li>
-<li>Next: the methods for the LLM case and the DM case.</li>
-</ul>
-<style type="text/css">
-span.MJX_Assistive_MathML {
-position:absolute!important;
-clip: rect(1px, 1px, 1px, 1px);
-padding: 1px 0 0 0!important;
-border: 0!important;
-height: 1px!important;
-width: 1px!important;
-overflow: hidden!important;
-display:block!important;
-}</style></aside>
 </section>
 <section id="case-1-llm-based-deductive-codebook-application" class="slide level2">
 <h2>Case 1: LLM-Based Deductive Codebook Application</h2>
@@ -3504,58 +2001,6 @@ display:block!important;
 <div class="fragment cl-step" data-fragment-index="4">
 
 </div>
-<aside class="notes">
-<p><strong>Entry: One app for both cases</strong> (Next.js 16 + React 19 frontend, FastAPI backend, models self-hosted or on VT ARC; built by me + AI)</p>
-<ul>
-<li>Case 1 is built around large language models.</li>
-<li>For consistency, both cases run in the same app: a FastAPI backend behind a Next.js 16, React 19 frontend.</li>
-<li>Models are hosted either on my own computer or by VT’s Advanced Research Computing (ARC).</li>
-<li>I’m programming it with a combination of my own work and AI-based coding systems, and documenting that process too: how the harness gets coded and compiled is part of the project-stack.</li>
-</ul>
-<p><strong>Click 1: Models</strong> (GLM 5.3, GPT OSS, DeepSeek V4.1 × thinking allocation)</p>
-<ul>
-<li>I plan to use GLM 5.3, GPT OSS, and DeepSeek V4.1, because all three are currently hosted on ARC.</li>
-<li>They vary in size, so we can see how much size matters, and in how much thinking they’re allocated.</li>
-</ul>
-<p><strong>Click 2: The prompt, one dimension per request</strong> (prompt card: codebook dimension, examples, snippet, task → five requests, one or more positions each)</p>
-<ul>
-<li>Each prompt has the same general structure:
-<ul>
-<li>The codebook for one dimension: its definition and its three positions.</li>
-<li>Examples: coded snippets for each position.</li>
-<li>The snippet itself.</li>
-<li>The task: apply one or more of the codes for that dimension.</li>
-</ul></li>
-<li>The same structure runs once for each of the five dimensions.</li>
-<li>That’s five times the requests, but there are good reasons for it:
-<ul>
-<li>Each snippet–code pair is much easier to parse.</li>
-<li>The codes overlap, so separating dimensions keeps them from bleeding into each other.</li>
-<li>It fits comfortably in the context window.</li>
-</ul></li>
-</ul>
-<p><strong>Click 3: F1 vs. ground truth</strong> (outputs scored; loop back to refine the prompt)</p>
-<ul>
-<li>We’ll talk more about evaluation after Case 2, but the main measure for improving the prompts is F1 against my ground-truth coding.</li>
-<li>Score, refine the prompt (its codebook wording, its examples, its task framing), score again.</li>
-</ul>
-<p><strong>Click 4: Uncertain</strong> (all three positions or none → flag for review)</p>
-<ul>
-<li>I’m also adding an uncertain category. It’s raised when a dimension gets all three positions, or none of them.</li>
-<li>Neither should happen: there’s no case where no position applies on a dimension, and no case where every position applies.</li>
-<li>The LLM can also say it’s uncertain directly. The decision model gets questions that signal uncertainty too, so both cases give us something to go look at when there’s confusion.</li>
-</ul>
-<style type="text/css">
-span.MJX_Assistive_MathML {
-position:absolute!important;
-clip: rect(1px, 1px, 1px, 1px);
-padding: 1px 0 0 0!important;
-border: 0!important;
-height: 1px!important;
-width: 1px!important;
-overflow: hidden!important;
-display:block!important;
-}</style></aside>
 </section>
 <section id="case-2-dm-based-deductive-codebook-application" class="slide level2">
 <h2>Case 2: DM-Based Deductive Codebook Application</h2>
@@ -3574,49 +2019,6 @@ display:block!important;
 <div class="fragment dm-step" data-fragment-index="4">
 
 </div>
-<aside class="notes">
-<p><strong>Entry: Same app, a decision model</strong> (same Next.js + FastAPI app as Case 1; d3-mini on VT ARC, maybe local models)</p>
-<ul>
-<li>Case 2 swaps the large language model for a decision model.</li>
-<li>It’s the same app as Case 1. Only the model and how I configure it change.</li>
-<li>On ARC, that’s d3-mini, the only decision model they host. I may also run some decision models on my own computer; I haven’t decided which yet.</li>
-</ul>
-<p><strong>Click 1: A question set is a circuit</strong> (gates feed a position question; multi-metaphor gate; low probability skips)</p>
-<ul>
-<li>Decision models aren’t prompted the way LLMs are. Instead of prose instructions, you give the model a question set: named questions with predefined types (yes/no, score, choice), each answered with probabilities instead of generated text.</li>
-<li>A question set isn’t one question. It’s closer to a custom circuit: several questions feeding into one another, with thresholds between them, filtering down to the right information before the model makes its decision.</li>
-<li>For example: is GenAI described here? If the probability clears the threshold, the set probes the description’s attributes: does it have intentions? Does it learn over time? How human-like is it? Only once those answers point somewhere does a position question come in.</li>
-<li>It works like twenty questions: instead of asking the model which position applies outright, the probes poke at features of the description and build up confidence that a position fits. That keeps the interpretive work in how I design the question set, not in one open-ended judgment by the model.</li>
-<li>Alongside that, a multi-metaphor gate flags a snippet that holds more than one metaphor.</li>
-<li>I won’t go deeper into the question types here; there’s an appendix slide after the questions.</li>
-</ul>
-<p><strong>Click 2: One question set per dimension</strong> (question-set card → five dimensions, one or more positions each)</p>
-<ul>
-<li>The configuration mirrors Case 1. The question set has the same slots as the prompt: the snippet, the gates, the dimension’s position question, and the multi-metaphor gate. Where Case 1 has one prompt per dimension, Case 2 has one question set per dimension.</li>
-<li>The decision model could apply every code at once: all the questions for a snippet can go in one batch, and each question is answered separately against the snippet anyway.</li>
-<li>I’m still writing and refining the question sets per dimension, so the two cases stay comparable: same task, same unit of configuration, different kind of model.</li>
-</ul>
-<p><strong>Click 3: F1 vs. ground truth</strong> (outputs scored; refine the question set)</p>
-<ul>
-<li>Same evaluation loop as Case 1: F1 against my ground-truth coding drives refining the question sets: the questions, and the thresholds between them.</li>
-<li>Score, refine, score again. More on evaluation next.</li>
-</ul>
-<p><strong>Click 4: Uncertain</strong> (all three positions, none, or the multi-metaphor gate → I review)</p>
-<ul>
-<li>Like Case 1, a snippet goes to me for review when a dimension gets all three positions or none of them.</li>
-<li>The decision model adds a third trigger: the multi-metaphor gate. When a snippet carries more than one metaphor, the codes are likely to blur, so it’s flagged too.</li>
-</ul>
-<style type="text/css">
-span.MJX_Assistive_MathML {
-position:absolute!important;
-clip: rect(1px, 1px, 1px, 1px);
-padding: 1px 0 0 0!important;
-border: 0!important;
-height: 1px!important;
-width: 1px!important;
-overflow: hidden!important;
-display:block!important;
-}</style></aside>
 </section>
 <section id="evaluation-criteria" class="slide level2">
 <h2>Evaluation Criteria</h2>
@@ -3638,53 +2040,6 @@ display:block!important;
 <div class="fragment ev-step" data-fragment-index="5">
 
 </div>
-<aside class="notes">
-<p><strong>Entry: Intrinsic and extrinsic</strong> (two panels: the deductive coding task | the system around it)</p>
-<ul>
-<li>To compare the two cases, I use intrinsic and extrinsic criteria.</li>
-<li>Intrinsic criteria look at the deductive coding task itself. Extrinsic criteria look more broadly than the deductive step, at the whole system that does it.</li>
-<li>The point to hold onto: there are quantitative and qualitative measures, not just a score.</li>
-</ul>
-<p><strong>Click 1: Precision, recall, F1</strong> (bars for each of the five dimensions, plus across dimensions)</p>
-<ul>
-<li>Intrinsic performance is precision, recall, and F1.</li>
-<li>Both for each dimension (ontology, epistemology, operation, relationship, power and capability) and across all the dimensions.</li>
-</ul>
-<p><strong>Click 2: Me vs. the models</strong> (Me, LLM, DM; κ, IRR, F1 on the edges)</p>
-<ul>
-<li>We can also look at other inter-rater reliability statistics.</li>
-<li>We can compare me against each model, and the models against each other, and see how Cohen’s kappa, IRR, and F1 tell the same story or different ones.</li>
-</ul>
-<p><strong>Click 3: Time, cost, implementation complexity</strong> (quantitative, about the system)</p>
-<ul>
-<li>Other quantitative measures are about the system: time and cost.</li>
-<li>How long is it taking me to do all this, and at what expense in programming? And how complex is the implementation?</li>
-</ul>
-<p><strong>Click 4: Brittle → generalizable</strong> (knob slides toward generalizable; other research contexts)</p>
-<ul>
-<li>Now we’re into the qualitative side.</li>
-<li>We don’t want a brittle system that needs a lot of tweaking. We favor generalizability, especially whether the method could transfer to other research contexts.</li>
-</ul>
-<p><strong>Click 5: Debugging, adaptability, interpretability</strong> (qualitative tiles)</p>
-<ul>
-<li>And a few more qualitative, extrinsic measures:
-<ul>
-<li>Debugging complexity: how hard is it to find out why it went wrong?</li>
-<li>Adaptability and flexibility for other setups and other projects.</li>
-<li>Output interpretability: can I, or a reader, make sense of what it produced?</li>
-</ul></li>
-</ul>
-<style type="text/css">
-span.MJX_Assistive_MathML {
-position:absolute!important;
-clip: rect(1px, 1px, 1px, 1px);
-padding: 1px 0 0 0!important;
-border: 0!important;
-height: 1px!important;
-width: 1px!important;
-overflow: hidden!important;
-display:block!important;
-}</style></aside>
 </section>
 <section id="refutable-reflexivity-in-practice" class="slide level2">
 <h2>Refutable Reflexivity in Practice</h2>
@@ -3703,43 +2058,6 @@ display:block!important;
 <div class="fragment rx-step" data-fragment-index="4">
 
 </div>
-<aside class="notes">
-<p><strong>Entry: Building the methods</strong> (LLM and DM cases, iterations v1–v5)</p>
-<ul>
-<li>Alongside the evaluation, I’m examining refutable reflexivity in practice.</li>
-<li>Back on the slide introducing the concept, it meant real attention to traceability and justifiability through the whole process of building these methods. Here’s what that looks like concretely, as both cases go through iteration after iteration.</li>
-</ul>
-<p><strong>Click 1: Traceability</strong> (every model decision logged under each iteration)</p>
-<ul>
-<li>Concretely, both systems are designed so that every decision the models make is tracked: every snippet, every code, every prompt or question set, every configuration, every output.</li>
-</ul>
-<p><strong>Click 2: Justifiability</strong> (memos as I build)</p>
-<ul>
-<li>At the same time, I’m doing a lot of note-taking and memoing: how I’m designing these systems, how I’m prompt engineering them, and why I made each of those decisions.</li>
-<li>Things like: why one dimension per request? Why this example? Why this gate?</li>
-</ul>
-<p><strong>Click 3: Results</strong> (measures + decision logs + design memos → how these systems came about)</p>
-<ul>
-<li>So when I compile the end results, I don’t only have the quantitative and qualitative, intrinsic and extrinsic measures.</li>
-<li>I also have a rich body of data describing how these systems came about. That’s what lets me choose, selectively, which phase-instances to explain in the manuscript.</li>
-</ul>
-<p><strong>Click 4: Manuscript, appendix, repository</strong> (each layer deeper; all open to readers)</p>
-<ul>
-<li>Like the refutable reflexivity slide from Manuscript 2, the results are layered.</li>
-<li>The manuscript tells the story of the phase-instances where the cheese got made. The appendices hold the prompts, the question sets, and how each was configured. The repository holds everything logged: outputs, decision logs, configurations, memos.</li>
-<li>All of it will be available with the project, so other researchers can go as deep as they need to check, or refute, the interpretive chain.</li>
-</ul>
-<style type="text/css">
-span.MJX_Assistive_MathML {
-position:absolute!important;
-clip: rect(1px, 1px, 1px, 1px);
-padding: 1px 0 0 0!important;
-border: 0!important;
-height: 1px!important;
-width: 1px!important;
-overflow: hidden!important;
-display:block!important;
-}</style></aside>
 </section>
 <section id="returning-to-good-ai-infused-qr" class="slide level2">
 <h2>Returning to “Good” AI-Infused QR</h2>
@@ -3755,45 +2073,6 @@ display:block!important;
 <div class="fragment gd-step" data-fragment-index="3">
 
 </div>
-<aside class="notes">
-<p><strong>Entry: Performance</strong> (how well did it perform? gauge)</p>
-<ul>
-<li>That’s where we get back to what good AI-infused qualitative research looks like.</li>
-<li>Remember the predefined cheese from the comparative case study: because the codebook already existed, we set the standard up front. That’s what lets us evaluate both the cheese and how it was made.</li>
-<li>First, the measures: here’s how the system performed, quantitatively and qualitatively, intrinsically and extrinsically.</li>
-</ul>
-<p><strong>Click 1: Relevance</strong> (what does it avail us? figurative language across every snippet)</p>
-<ul>
-<li>We can also talk about what the system gives us. The whole point of this analysis was to look at instructors’ figurative language.</li>
-<li>Now we can look at that figurative language in a way we couldn’t before: across every snippet. With human analysis alone, this would be far too complex, and far too time- and resource-intensive.</li>
-</ul>
-<p><strong>Click 2: Refutable reflexivity</strong> (how well was it implemented? trustworthy, open to scrutiny, prompts and question sets clear)</p>
-<ul>
-<li>And we have refutable reflexivity. So not just “How well did it perform?” and “How well did it perform relative to our research goals?” but:
-<ul>
-<li>How well was it implemented?</li>
-<li>How trustworthy was the implementation?</li>
-<li>How open is it for other researchers to scrutinize?</li>
-<li>Is it clear how the prompts and the question sets work?</li>
-</ul></li>
-</ul>
-<p><strong>Click 3: Good AI-infused QR</strong> (all three converge; judged against the predefined cheese)</p>
-<ul>
-<li>Together, these are what let us say the research was done well: how well the cheese was made, what it’s for, and how well it was produced.</li>
-<li>And we can say it because we set the cheese standard before we started.</li>
-<li>That wraps up Manuscript 3.</li>
-</ul>
-<style type="text/css">
-span.MJX_Assistive_MathML {
-position:absolute!important;
-clip: rect(1px, 1px, 1px, 1px);
-padding: 1px 0 0 0!important;
-border: 0!important;
-height: 1px!important;
-width: 1px!important;
-overflow: hidden!important;
-display:block!important;
-}</style></aside>
 </section>
 <section id="wrap-up" class="slide level2" data-background-color="#E5751F">
 <h2>Wrap-Up</h2>
@@ -3914,34 +2193,6 @@ LLM vs. DM, one codebook
 <div class="fragment fs-step" data-fragment-index="3">
 
 </div>
-<aside class="notes">
-<p><strong>Entry: Three manuscripts</strong> (three empty panels)</p>
-<ul>
-<li>To wrap up, a quick look back at the three manuscripts and the method behind each.</li>
-</ul>
-<p><strong>Click 1: Manuscript 1, critical review</strong> (conceptual model: production, fixing, downstream)</p>
-<ul>
-<li>Manuscript 1 is a critical review: 50 years of transcription literature, two case studies of AI systems that notate and interpret, and from those, a conceptual model of AI-infused transcription quality.</li>
-</ul>
-<p><strong>Click 2: Manuscript 2, theory work</strong> (EER bridge, AI-infused QR quality framework, two audiences)</p>
-<ul>
-<li>Manuscript 2 is theory work. EER sits between engineering and social science, and the framework speaks to both: project-stacks, and refutable reflexivity.</li>
-</ul>
-<p><strong>Click 3: Manuscript 3, comparative case study</strong> (breadth-and-depth over 169 transcripts, figurative language codebook, human + AI coders)</p>
-<ul>
-<li>Manuscript 3 puts that framework into practice: a comparative case study of LLM-based and DM-based deductive codebook application, on instructors’ figurative language about GenAI across all 169 interviews.</li>
-</ul>
-<style type="text/css">
-span.MJX_Assistive_MathML {
-position:absolute!important;
-clip: rect(1px, 1px, 1px, 1px);
-padding: 1px 0 0 0!important;
-border: 0!important;
-height: 1px!important;
-width: 1px!important;
-overflow: hidden!important;
-display:block!important;
-}</style></aside>
 </section>
 <section id="good-ai-infused-qr-overview" class="slide level2">
 <h2>“Good” AI-Infused QR Overview</h2>
@@ -4033,48 +2284,6 @@ display:block!important;
 <div class="wu-good fragment fade-up" data-fragment-index="6">
 <p><strong>“Good” AI-infused QR:</strong> refined, again and again, between researchers’ expectations and practice</p>
 </div>
-<aside class="notes">
-<p><strong>Entry: Where “good” came from</strong> (empty story grid)</p>
-<ul>
-<li>So what makes AI-infused qualitative research “good”? Here’s how this dissertation got to an answer.</li>
-</ul>
-<p><strong>Click 1: Quality falls short</strong> (researchers reject GenAI; three objections)</p>
-<ul>
-<li>We started from inadequate notions of quality. Researchers either reject GenAI outright or accept output that’s “good enough.” Neither tells us what good AI-infused QR looks like.</li>
-</ul>
-<p><strong>Click 2: Back to transcription</strong> (orange, dashed: the past; qualities transformed and added)</p>
-<ul>
-<li>So we went back in time, to the first AI-infused qualitative practice: transcription. Fifty years of literature, from transcribers to ASR.</li>
-<li>There, quality didn’t vanish. It transformed, and new qualities were added.</li>
-</ul>
-<p><strong>Click 3: Generalize: refutable reflexivity</strong> (traceability + justifiability; manuscript, appendix, repository)</p>
-<ul>
-<li>Manuscript 2 generalized from transcription to AI-infused QR: the project-stack vocabulary, and refutable reflexivity as what good looks like.</li>
-</ul>
-<p><strong>Click 4: Apply: expectations ⇄ practice</strong> (hermeneutic circle, refined expectations)</p>
-<ul>
-<li>Manuscript 3 applies it. Gadamer’s hermeneutic circle: expectations go into practice, practice sends back refined expectations.</li>
-<li>So “good” is never fixed. It’s constantly refined between what researchers expect and what they find in practice.</li>
-</ul>
-<p><strong>Click 5: This dissertation, too</strong> (M1 → M2 → M3, looping)</p>
-<ul>
-<li>And this dissertation runs the same loop. Each manuscript set the expectations the next one tested, and what Manuscript 3 finds in practice feeds back into the framework from Manuscript 2.</li>
-</ul>
-<p><strong>Click 6: “Good” AI-infused QR</strong> (banner)</p>
-<ul>
-<li>That’s the answer: good AI-infused QR is refined, again and again, between researchers’ expectations and practice.</li>
-</ul>
-<style type="text/css">
-span.MJX_Assistive_MathML {
-position:absolute!important;
-clip: rect(1px, 1px, 1px, 1px);
-padding: 1px 0 0 0!important;
-border: 0!important;
-height: 1px!important;
-width: 1px!important;
-overflow: hidden!important;
-display:block!important;
-}</style></aside>
 </section>
 <section id="work-completed-vs.-work-remaining" class="slide level2">
 <h2>Work Completed vs. Work Remaining</h2>
@@ -4093,47 +2302,6 @@ display:block!important;
 <div class="fragment wp-step" data-fragment-index="4">
 
 </div>
-<aside class="notes">
-<p><strong>Entry: Three manuscripts</strong> (empty progress bars)</p>
-<ul>
-<li>Here’s where each manuscript stands.</li>
-</ul>
-<p><strong>Click 1: Manuscript 1, about 90%</strong> (literature review and conceptual model done; two case studies remaining)</p>
-<ul>
-<li>Manuscript 1 is about 90% complete. The literature review is done, and so is the conceptual model.</li>
-<li>What remains are the two case studies: AI systems that notate, and AI systems that interpret.</li>
-</ul>
-<p><strong>Click 2: Manuscript 2, mainly complete</strong> (theory work done; final write-up remaining)</p>
-<ul>
-<li>Manuscript 2 is mainly complete. The theory work is done: the problems, the project-stack vocabulary, refutable reflexivity.</li>
-<li>There’s still some describing and writing to do, but the argument is in place.</li>
-</ul>
-<p><strong>Click 3: Manuscript 3, set up</strong> (task, data, case design, model wrappers done; prompt engineering, extraction + labeling, analyses, write-up remaining)</p>
-<ul>
-<li>Manuscript 3 is set up: the task, the data, the case design.</li>
-<li>I’ve built wrappers that let me run all the question sets, do the prompt engineering, and work with the models through a clean interface.</li>
-<li>What remains: the prompt engineering itself, finishing the snippet extraction and the manual labeling of snippets, then running the analyses and evaluations, and writing it all up.</li>
-</ul>
-<p><strong>Click 4: Where I need feedback</strong> (orange flags)</p>
-<ul>
-<li>So the open questions, and where I’d most value your feedback:
-<ul>
-<li>Manuscript 1: the audio samples I’m using for the case studies.</li>
-<li>Manuscript 3: the methods of the comparative case study.</li>
-<li>Manuscript 3: how I’m going about the LLM and DM implementations, the wrappers and the prompt engineering.</li>
-</ul></li>
-</ul>
-<style type="text/css">
-span.MJX_Assistive_MathML {
-position:absolute!important;
-clip: rect(1px, 1px, 1px, 1px);
-padding: 1px 0 0 0!important;
-border: 0!important;
-height: 1px!important;
-width: 1px!important;
-overflow: hidden!important;
-display:block!important;
-}</style></aside>
 </section>
 <section id="anticipated-timeline" class="slide level2">
 <h2>Anticipated Timeline</h2>
@@ -4149,39 +2317,6 @@ display:block!important;
 <div class="fragment wt-step" data-fragment-index="3">
 
 </div>
-<aside class="notes">
-<p><strong>Entry: December to June</strong> (month axis, today marker)</p>
-<ul>
-<li>I want your feedback on the timeline, so here are two versions.</li>
-</ul>
-<p><strong>Click 1: Aggressive, graduate in May</strong> (hand in mid-March)</p>
-<ul>
-<li>The aggressive plan has me graduating in May, which means handing in the dissertation by March.</li>
-<li>December through mid-February: finish the Manuscript 2 write-up, run the Manuscript 1 case studies, and, in parallel, the Manuscript 3 prompt engineering, snippet labeling, and analyses. Then write up Manuscript 3 by early March.</li>
-</ul>
-<p><strong>Click 2: Conservative, graduate in June</strong> (hand in late April or May)</p>
-<ul>
-<li>The conservative plan has me graduating in June, handing in around late April or May.</li>
-<li>Same work, more room: the Manuscript 3 prompt engineering, labeling, and analyses run through March, the case studies into March, and the Manuscript 3 write-up through April.</li>
-</ul>
-<p><strong>Click 3: The trade-off</strong> (fewer case-study analyses; about seven weeks between hand-ins; which fits?)</p>
-<ul>
-<li>The difference is mostly the Manuscript 3 analyses. A lot of that work is the quantitative work of implementing the case studies.</li>
-<li>The aggressive plan works if we reduce some of those analyses.</li>
-<li>I’m holding myself to a very high standard, partly because the field is so far behind on this. It’s hard to know where the right balance is.</li>
-<li>So I’d like your feedback: which of these is more appropriate, and if it’s the aggressive one, which analyses could we scale back?</li>
-</ul>
-<style type="text/css">
-span.MJX_Assistive_MathML {
-position:absolute!important;
-clip: rect(1px, 1px, 1px, 1px);
-padding: 1px 0 0 0!important;
-border: 0!important;
-height: 1px!important;
-width: 1px!important;
-overflow: hidden!important;
-display:block!important;
-}</style></aside>
 </section>
 <section id="thank-you" class="slide level2 center conclusion">
 <h2>Thank You</h2>
@@ -4212,44 +2347,6 @@ display:block!important;
 <div class="fragment qt-step" data-fragment-index="4">
 
 </div>
-<aside class="notes">
-<p><strong>Entry: Prompting an LLM</strong> (prose prompt → generated text → parse)</p>
-<ul>
-<li>With an LLM, the prompt is prose: instructions, the codebook, and the snippet. The model generates text, and I parse the code out of that text.</li>
-<li>Whatever structure the answer has, I asked for it in the prompt and have to check that I got it.</li>
-</ul>
-<p><strong>Click 1: Noul</strong> (yes/no → P(yes))</p>
-<ul>
-<li>A decision model takes a question set instead: named questions, each with a predefined type.</li>
-<li>A noul question is yes/no. The answer is a single probability that the answer is yes. You can describe what yes and no mean.</li>
-</ul>
-<p><strong>Click 2: Choice</strong> (named options → a distribution plus confidence)</p>
-<ul>
-<li>A choice question lists named options, each with an optional description. The answer is a probability for every option, plus a confidence from 0 (all options equally likely) to 1 (one option has all the probability).</li>
-<li>This is the type the codebook dimensions use: the three positions on a continuum are the options.</li>
-</ul>
-<p><strong>Click 3: Score</strong> (ordered levels → probability-weighted level)</p>
-<ul>
-<li>A score question gives ordered levels, lowest first, from 2 to 10 on ARC’s d3-mini. The score is averaged by probability, so it can fall between levels.</li>
-</ul>
-<p><strong>Click 4: Prose in, text out vs. typed in, probabilities out</strong></p>
-<ul>
-<li>So the difference: an LLM takes prose and returns text I have to interpret; a decision model takes typed questions and returns probabilities directly, with no generated text.</li>
-<li>In Case 2 these don’t stand alone: a question set chains them, with thresholds between questions, like a small circuit that filters down to the decision.</li>
-<li>Each question is answered separately against the input, which is why batching many questions is possible, and why cost grows with input length times the number of questions.</li>
-<li>Source: ARC’s documentation for llm-api.arc.vt.edu (the d3-mini decision model and its /api/v1/systemone endpoint).</li>
-</ul>
-<style type="text/css">
-span.MJX_Assistive_MathML {
-position:absolute!important;
-clip: rect(1px, 1px, 1px, 1px);
-padding: 1px 0 0 0!important;
-border: 0!important;
-height: 1px!important;
-width: 1px!important;
-overflow: hidden!important;
-display:block!important;
-}</style></aside>
 
 </section>
     </div>
